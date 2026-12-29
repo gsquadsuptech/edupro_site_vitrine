@@ -48,6 +48,7 @@ export async function QuebecFooter() {
           <div className="lg:col-span-2">
             <QuebecLogo className="mb-4 text-[19px]" />
             <p className="text-sm text-muted-foreground">{t("tagline")}</p>
+            <p className="mt-2 text-sm text-muted-foreground">{t("footer.meaning")}</p>
           </div>
           {columns.map((column) => (
             <div key={column.title}>

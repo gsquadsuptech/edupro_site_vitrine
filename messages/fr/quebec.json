@@ -80,7 +80,7 @@
     "title": "Pensé pour les employeurs du Québec",
     "items": [
       { "title": "LOI DU 1 %", "lead": "Formation de la main-d’œuvre", "points": ["Masse salariale de plus de 2 M$ : au moins 1 % à investir en formation", "Attestations et rapports de formation fournis pour votre dossier"] },
-      { "title": "EN FRANÇAIS", "lead": "Du premier écran au soutien", "points": ["Cours, plateforme et ateliers en français", "Équipe de soutien francophone"] },
+      { "title": "EN FRANÇAIS", "lead": "Du premier écran au soutien", "points": ["Cours, plateforme et ateliers en français", "Soutien en français par courriel, aux heures du Québec"] },
       { "title": "PARTOUT AU QUÉBEC", "lead": "En ligne ou sur place", "points": ["Ateliers à l’heure de l’Est", "Format intensif offert dans vos locaux, sur soumission"] }
     ]
   },
@@ -95,6 +95,7 @@
   },
   "newsletter": { "title": "Recevez notre infolettre", "subtitle": "Nouveaux parcours, dates d’ateliers et conseils pratiques sur l’IA au travail.", "placeholder": "Votre courriel", "cta": "M’abonner", "submitting": "Inscription...", "success": "Merci, votre abonnement est enregistré.", "error": "L’abonnement n’a pas fonctionné. Réessayez dans quelques instants.", "unsubscribe": "En vous abonnant, vous acceptez de recevoir les courriels d’EduPro Diangal. Désabonnement possible en tout temps." },
   "footer": {
+    "meaning": "« Diangal » veut dire « enseigner » en wolof.",
     "catalogue": "Catalogue",
     "resources": "Ressources",
     "company": "EduPro Diangal",
@@ -319,7 +320,7 @@
         { "q": "Faut-il des connaissances techniques ?", "a": "Non. Les parcours s’adressent à des équipes sans profil technique. Le cours d’entrée explique l’IA sans jargon avant de passer aux parcours par métier." },
         { "q": "Combien coûte une formation ?", "a": "Le prix est établi sur soumission, selon le nombre de personnes, le lieu et le nombre de parcours choisis." },
         { "q": "La formation compte-t-elle pour la Loi du 1 % ?", "a": "La loi vise les employeurs dont la masse salariale dépasse 2 M$. Nous vous remettons les attestations et les rapports à joindre à votre dossier. L’admissibilité de vos dépenses dépend de votre situation : validez-la avec votre comptable ou auprès de la Commission des partenaires du marché du travail." },
-        { "q": "Tout se passe-t-il en français ?", "a": "Oui : les cours, la plateforme et les ateliers sont en français. Certains outils d’IA utilisés en exercice peuvent afficher des menus en anglais." },
+        { "q": "Tout se passe-t-il en français ?", "a": "Oui : les cours, la plateforme, les ateliers et le soutien par courriel sont en français. Certains outils d’IA utilisés en exercice peuvent afficher des menus en anglais." },
         { "q": "Quels outils faut-il prévoir ?", "a": "Un ordinateur et une connexion Internet. Les parcours s’appuient sur des outils gratuits ou offerts en version gratuite, comme ChatGPT, Claude, Gemini et Perplexity." },
         { "q": "Pouvons-nous travailler sur nos propres dossiers ?", "a": "Oui, c’est le but des ateliers. Retirez d’abord les renseignements personnels et confidentiels des documents utilisés." }
       ]
