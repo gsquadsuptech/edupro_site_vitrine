@@ -11,7 +11,7 @@ export async function QuebecFooter() {
       title: t("footer.catalogue"),
       links: [
         { href: `${home}#parcours`, label: t("nav.catalogue") },
-        { href: `${home}#format`, label: t("nav.format") },
+        { href: `${home}/entreprises`, label: t("nav.format") },
       ],
     },
     {

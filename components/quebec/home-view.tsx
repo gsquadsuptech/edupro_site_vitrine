@@ -153,7 +153,7 @@ export async function QuebecHomeView() {
                     <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{x.boxLabel ?? t("paths.toolsLabel")}</p>
                     <p className="text-sm font-semibold text-foreground">{x.box}</p>
                   </div>
-                  <Button asChild variant="outline" className="w-full bg-transparent group-hover:bg-primary group-hover:text-primary-foreground"><Link href={demo} aria-label={`${t("paths.cta")} : ${x.title}`}>{t("paths.cta")}<ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
+                  <Button asChild variant="outline" className="w-full bg-transparent group-hover:bg-primary group-hover:text-primary-foreground"><Link href={`${demo}?parcours=${i}`} aria-label={`${t("paths.cta")} : ${x.title}`}>{t("paths.cta")}<ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
                 </div>
                 )
               })}

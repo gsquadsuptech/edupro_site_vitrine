@@ -9,9 +9,12 @@ import { PaymentSection } from "@/components/sections/enterprises/payment-sectio
 import { FAQSection } from "@/components/sections/enterprises/faq-section"
 import { ExtendedFAQSection } from "@/components/sections/enterprises/extended-faq-section"
 import { FinalCTASection } from "@/components/sections/enterprises/final-cta-section"
+import { QuebecEnterprisesView } from "@/components/quebec/enterprises-view"
+import { isQuebec } from "@/lib/market"
+import quebecMessages from "@/messages/fr/quebec.json"
 import type { Metadata } from "next"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = isQuebec ? quebecMessages.enterprises.meta : {
     title: "Pour les Entreprises - EduPro",
     description: "Transformez vos équipes avec EduPro : Onboarding, Upskilling, et mesure de l'impact en temps réel.",
 }
@@ -21,6 +24,8 @@ export default async function EntreprisePage({
 }: {
     params: Promise<{ locale: string }>
 }) {
+    if (isQuebec) return <QuebecEnterprisesView />
+
     const { locale } = await params
 
     return (

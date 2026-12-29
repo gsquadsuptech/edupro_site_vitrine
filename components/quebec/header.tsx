@@ -16,7 +16,7 @@ export function QuebecHeader() {
   const links = [
     { href: home, label: t("home") },
     { href: `${home}#parcours`, label: t("catalogue") },
-    { href: `${home}#format`, label: t("enterprises") },
+    { href: `${home}/entreprises`, label: t("enterprises") },
     { href: `${home}#employeurs`, label: t("law") },
     { href: `${home}/a-propos`, label: t("about") },
     { href: `${home}/contact`, label: t("contact") },

@@ -1,6 +1,12 @@
 /**
  * Email notification utilities for marketing forms
  */
+import { isQuebec } from "@/lib/market"
+
+// Boite qui recoit les formulaires. CONTACT_EMAIL (variable serveur) permet a
+// la vitrine Quebec d'avoir la sienne ; sans elle, rien ne change.
+const RECIPIENT = process.env.CONTACT_EMAIL || 'contact@edupro.africa'
+const BRAND = isQuebec ? 'EduPro Diangal' : 'EduPro'
 
 interface EmailNotificationOptions {
     type: 'investor' | 'trainer' | 'demo' | 'contact' | 'newsletter' | 'spontaneous'
@@ -9,7 +15,7 @@ interface EmailNotificationOptions {
 }
 
 /**
- * Send email notification to contact@edupro.africa
+ * Send email notification to the contact mailbox (RECIPIENT)
  */
 export async function sendFormNotificationEmail(options: EmailNotificationOptions): Promise<void> {
     const RESEND_API_KEY = process.env.RESEND_API_KEY
@@ -33,8 +39,8 @@ export async function sendFormNotificationEmail(options: EmailNotificationOption
                 'Content-Type': 'application/json',
             },
             body: JSON.stringify({
-                from: `EduPro Notifications <${RESEND_FROM_EMAIL}>`,
-                to: ['contact@edupro.africa'],
+                from: `${BRAND} Notifications <${RESEND_FROM_EMAIL}>`,
+                to: [RECIPIENT],
                 subject,
                 html: htmlContent,
             }),
@@ -55,15 +61,15 @@ export async function sendFormNotificationEmail(options: EmailNotificationOption
 
 function getEmailSubject(type: string, data: Record<string, any>, locale: string): string {
     const subjects: Record<string, string> = {
-        investor: `[EduPro] Nouvelle demande d'investisseur - ${data.full_name || 'Sans nom'}`,
-        trainer: `[EduPro] Nouvelle candidature formateur - ${data.first_name || ''} ${data.last_name || ''}`,
-        demo: `[EduPro] Nouvelle demande de démo - ${data.company_name || data.institute_name || 'Sans nom'}`,
-        contact: `[EduPro] Nouveau message de contact - ${data.subject || 'Sans sujet'}`,
-        newsletter: `[EduPro] Nouvelle inscription newsletter`,
-        spontaneous: `[EduPro] Nouvelle candidature spontanée - ${data.first_name || ''} ${data.last_name || ''}`,
+        investor: `[${BRAND}] Nouvelle demande d'investisseur - ${data.full_name || 'Sans nom'}`,
+        trainer: `[${BRAND}] Nouvelle candidature formateur - ${data.first_name || ''} ${data.last_name || ''}`,
+        demo: `[${BRAND}] Nouvelle demande de démo - ${data.company_name || data.institute_name || 'Sans nom'}`,
+        contact: `[${BRAND}] Nouveau message de contact - ${data.subject || 'Sans sujet'}`,
+        newsletter: `[${BRAND}] Nouvelle inscription newsletter`,
+        spontaneous: `[${BRAND}] Nouvelle candidature spontanée - ${data.first_name || ''} ${data.last_name || ''}`,
     }
 
-    return subjects[type] || `[EduPro] Nouvelle soumission de formulaire`
+    return subjects[type] || `[${BRAND}] Nouvelle soumission de formulaire`
 }
 
 function generateEmailTemplate(type: string, data: Record<string, any>, locale: string): string {
@@ -172,7 +178,7 @@ function generateEmailTemplate(type: string, data: Record<string, any>, locale: 
           ${content}
           <div class="footer">
             <p>Cette notification a été générée automatiquement par le système EduPro.</p>
-            <p>Date: ${new Date().toLocaleString('fr-FR', { timeZone: 'Africa/Dakar' })}</p>
+            <p>Date: ${new Date().toLocaleString(isQuebec ? 'fr-CA' : 'fr-FR', { timeZone: isQuebec ? 'America/Toronto' : 'Africa/Dakar' })}</p>
           </div>
         </div>
       </div>
