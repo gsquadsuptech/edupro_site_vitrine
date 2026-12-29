@@ -1,9 +1,11 @@
 import { defineRouting } from 'next-intl/routing';
 import { createNavigation } from 'next-intl/navigation';
+import { isQuebec } from '@/lib/market';
 
 export const routing = defineRouting({
-    // A list of all locales that are supported
-    locales: ['fr', 'en'],
+    // A list of all locales that are supported. La vitrine Québec est publiée
+    // en français d'abord : l'anglais s'ouvrira avec ses propres textes.
+    locales: (isQuebec ? ['fr'] : ['fr', 'en']) as ['fr', 'en'],
 
     // Used when no locale matches
     defaultLocale: 'fr',

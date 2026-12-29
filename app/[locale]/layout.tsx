@@ -12,6 +12,10 @@ import { Toaster } from "@/components/ui/sonner";
 import { RecaptchaProvider } from "@/components/marketing/recaptcha-provider";
 import { FloatingActions } from "@/components/ui/floating-actions";
 import { AuthProvider } from "@/hooks/useAuth";
+import { QuebecHeader } from "@/components/quebec/header";
+import { QuebecFooter } from "@/components/quebec/footer";
+import { isQuebec } from "@/lib/market";
+import quebecMessages from "@/messages/fr/quebec.json";
 
 // import { Inter, Poppins } from "next/font/google"; // Import fonts
 // import "../globals.css";
@@ -43,11 +47,14 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-    title: {
+    title: isQuebec ? {
+        template: '%s | EduPro Diangal',
+        default: quebecMessages.meta.title,
+    } : {
         template: '%s | EduPro',
         default: 'EduPro - Plateforme de formation professionnelle adaptée à l\'Afrique. Entreprises, professionnels, formateurs : transformez vos talents. 🇸🇳 🇨🇮 🇰🇪',
     },
-    description: 'Plateforme d\'éducation en ligne pour l\'Afrique',
+    description: isQuebec ? quebecMessages.meta.description : 'Plateforme d\'éducation en ligne pour l\'Afrique',
     manifest: '/icons/site.webmanifest',
     icons: {
         icon: [
@@ -79,6 +86,7 @@ export const metadata: Metadata = {
 const CLIENT_NAMESPACES = [
     'common', 'landing', 'marketplace', 'enterprises', 'professionals',
     'trainers', 'blog', 'careers', 'about', 'investors',
+    ...(isQuebec ? ['quebec'] : []),
 ];
 
 function pick(source: Record<string, unknown>, keys: string[]) {
@@ -105,7 +113,7 @@ export default async function LocaleLayout({
     const messages = pick(allMessages as Record<string, unknown>, CLIENT_NAMESPACES);
 
     return (
-        <html lang={locale} suppressHydrationWarning>
+        <html lang={isQuebec && locale === 'fr' ? 'fr-CA' : locale} suppressHydrationWarning>
             <body className={`${inter.variable} ${poppins.variable} font-sans antialiased`}>
                 {/* Charge avant tout le reste, en ES5 : c'est lui qui rapporte les
                     erreurs de chargement des bundles sur les vieux navigateurs. */}
@@ -121,12 +129,13 @@ export default async function LocaleLayout({
                             <RecaptchaProvider>
                                 <div className="flex min-h-screen flex-col">
                                     <StagingBanner />
-                                    <Header />
+                                    {isQuebec ? <QuebecHeader /> : <Header />}
                                     <main className="flex-1">{children}</main>
-                                    <Footer />
+                                    {isQuebec ? <QuebecFooter /> : <Footer />}
                                 </div>
                                 <Toaster />
-                                <FloatingActions />
+                                {/* WhatsApp et robot : numéros et textes de la vitrine Afrique. */}
+                                {!isQuebec && <FloatingActions />}
                             </RecaptchaProvider>
                         </ThemeProvider>
                     </AuthProvider>

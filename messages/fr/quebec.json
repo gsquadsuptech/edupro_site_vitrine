@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "EduPro Diangal | La formation en IA pour les équipes d’ici",
+    "description": "Cinq parcours pratiques, en français, pour former vos équipes à l’IA : ventes, marketing, ressources humaines, finance et gestion."
+  },
+  "tagline": "La formation en IA pour les équipes d’ici",
+  "nav": {
+    "label": "Navigation principale",
+    "menu": "Menu",
+    "home": "Accueil",
+    "catalogue": "IA pour les Pros",
+    "enterprises": "Entreprises",
+    "law": "Loi du 1 %",
+    "about": "À propos",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "demo": "Demander une démo",
+    "format": "Format entreprise",
+    "partners": "Institutions et partenaires",
+    "trainers": "Animer nos ateliers"
+  },
+  "hero": {
+    "title": "Formez vos équipes à l’IA,",
+    "highlight": "métier par métier",
+    "subtitle": "Cinq parcours pratiques, en français, pour les ventes, le marketing, les ressources humaines, la finance et la gestion.",
+    "secondary": "Voir les parcours",
+    "imageAlt": "Trois collègues travaillent côte à côte devant leurs ordinateurs",
+    "checks": ["Aucun prérequis technique", "Attestation à la réussite"],
+    "stats": [
+      { "value": "5", "label": "Parcours métiers" },
+      { "value": "15", "label": "Cours pratiques" },
+      { "value": "6 sem.", "label": "Par parcours" },
+      { "value": "8 à 15", "label": "Personnes par groupe" }
+    ]
+  },
+  "problem": {
+    "title": "L’IA est au bureau. La méthode, pas toujours.",
+    "subtitle": "Quatre situations que nos parcours aident à corriger.",
+    "imageAlt": "Une équipe en atelier autour d’une table, devant un mur de notes autocollantes",
+    "consequence": "Conséquence :",
+    "closing": "Et si la formation partait de votre métier plutôt que de l’outil ?",
+    "items": [
+      { "title": "Usages dispersés", "lead": "Chacun sa méthode", "text": "Les outils d’IA sont adoptés au cas par cas, sans pratique commune d’un poste à l’autre.", "consequence": "des résultats inégaux et difficiles à reproduire." },
+      { "title": "Formations génériques", "lead": "Trop loin du poste", "text": "Une introduction à l’IA ne montre pas comment préparer une relance, une offre d’emploi ou un budget.", "consequence": "peu de changement dans le travail quotidien." },
+      { "title": "Données exposées", "lead": "Un réflexe à acquérir", "text": "Coller un document client dans un outil public peut exposer des renseignements personnels.", "consequence": "un risque pour l’entreprise et pour ses clients." },
+      { "title": "Preuves manquantes", "lead": "Des heures oubliées", "text": "Sans registre ni attestation, la formation suivie est difficile à documenter.", "consequence": "des dépenses difficiles à justifier." }
+    ]
+  },
+  "solution": {
+    "title": "Un catalogue, trois engagements",
+    "subtitle": "« IA pour les Pros » est conçu avec Algorix Solutions pour des équipes sans profil technique, qui veulent des résultats dans leur travail courant.",
+    "items": [
+      { "title": "Par métier", "lead": "Vos dossiers, vos tâches", "text": "Chaque parcours part du travail réel d’une fonction et se termine par un projet appliqué.", "note": "Exemple : une séquence de prospection prête à envoyer" },
+      { "title": "En direct et en ligne", "lead": "70 % en ligne, 30 % en atelier", "text": "Vos équipes avancent à leur rythme, puis pratiquent en atelier avec une formatrice ou un formateur.", "note": "Aussi offert en format intensif, dans vos locaux" },
+      { "title": "Preuves à l’appui", "lead": "Progression, résultats, attestations", "text": "La plateforme conserve la progression et les résultats de chaque personne. Vos rapports sont prêts à exporter.", "note": "Attestation EduPro Diangal × Algorix à la réussite" }
+    ]
+  },
+  "paths": {
+    "title": "Choisissez le parcours de votre équipe",
+    "toolsLabel": "Outils",
+    "cta": "Demander une démo",
+    "items": [
+      { "tag": "COURS D’ENTRÉE · 3 SEMAINES", "title": "Comprendre l’IA sans jargon technique", "points": ["Ce que l’IA générative fait, et ne fait pas", "Cinq cas d’usage concrets", "Premiers pas avec les outils", "Un atelier en direct par semaine"], "boxLabel": "Pour qui", "box": "Tous les métiers, tous les niveaux" },
+      { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour les Commerciaux & Vente", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Gemini, ChatGPT ou Claude, Perplexity, Apollo.io, Gamma" },
+      { "tag": "PARCOURS 2 · 6 SEMAINES", "title": "IA pour le Marketing & Communication", "points": ["Fini de créer à la main", "De l’audience à la conversion", "La marque incontournable"], "box": "ChatGPT ou Claude, Gemini, Canva, HeyGen, Perplexity" },
+      { "tag": "PARCOURS 3 · 6 SEMAINES", "title": "IA pour les RH & Recrutement", "points": ["Fini de se noyer dans les CV", "Former, engager, fidéliser", "Le DRH augmenté"], "box": "ChatGPT ou Claude, Gemini, Manatal, Perplexity, Gamma" },
+      { "tag": "PARCOURS 4 · 6 SEMAINES", "title": "IA pour la Finance & Comptabilité", "points": ["Fini de passer des heures sur les chiffres", "Décider avec précision", "Le financier augmenté"], "box": "Gemini dans Sheets, ChatGPT ou Claude, Perplexity, NotebookLM, Gamma" },
+      { "tag": "PARCOURS 5 · 6 SEMAINES", "title": "IA pour les Managers & Dirigeants", "points": ["Fini de décider dans le flou", "Leader augmenté", "Le dirigeant incontournable"], "box": "ChatGPT ou Claude, Gemini, Perplexity, NotebookLM, Gamma" }
+    ]
+  },
+  "format": {
+    "title": "Le format en chiffres",
+    "items": [
+      { "value": "70 %", "label": "EN LIGNE", "text": "À faire au moment qui convient" },
+      { "value": "30 %", "label": "EN ATELIER", "text": "En direct, avec une personne formatrice" },
+      { "value": "3", "label": "COURS PAR PARCOURS", "text": "Deux semaines chacun" },
+      { "value": "2 jours", "label": "PAR COURS EN INTENSIF", "text": "12 à 14 heures de pratique en entreprise" },
+      { "value": "70 %", "label": "SEUIL DE RÉUSSITE", "text": "Exigé pour chaque cours" },
+      { "value": "1", "label": "PROJET FINAL", "text": "Réalisé à partir de votre travail" }
+    ]
+  },
+  "employers": {
+    "title": "Pensé pour les employeurs du Québec",
+    "items": [
+      { "title": "LOI DU 1 %", "lead": "Formation de la main-d’œuvre", "points": ["Masse salariale de plus de 2 M$ : au moins 1 % à investir en formation", "Attestations et rapports de formation fournis pour votre dossier"] },
+      { "title": "EN FRANÇAIS", "lead": "Du premier écran au soutien", "points": ["Cours, plateforme et ateliers en français", "Équipe de soutien francophone"] },
+      { "title": "PARTOUT AU QUÉBEC", "lead": "En ligne ou sur place", "points": ["Ateliers à l’heure de l’Est", "Format intensif offert dans vos locaux, sur soumission"] }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à former vos équipes ?",
+    "items": [
+      { "title": "JE REPRÉSENTE UNE ENTREPRISE", "text": "Démonstration en ligne · Soumission selon la taille du groupe", "cta": "Demander une démo" },
+      { "title": "JE REPRÉSENTE UNE INSTITUTION", "text": "Cégeps, organismes et cabinets · Offre en marque blanche", "cta": "Parler partenariat" },
+      { "title": "JE SUIS FORMATRICE OU FORMATEUR", "text": "Animation d’ateliers en français au Québec", "cta": "Proposer ma candidature" }
+    ],
+    "reassurances": ["Aucun prérequis technique", "Plateforme et soutien en français", "Attestation à la réussite de chaque parcours", "Rapports de formation exportables"]
+  },
+  "newsletter": {
+    "title": "Recevez notre infolettre",
+    "subtitle": "Nouveaux parcours, dates d’ateliers et conseils pratiques sur l’IA au travail.",
+    "placeholder": "Votre courriel",
+    "cta": "M’abonner",
+    "submitting": "Inscription...",
+    "success": "Merci, votre abonnement est enregistré.",
+    "error": "L’abonnement n’a pas fonctionné. Réessayez dans quelques instants.",
+    "unsubscribe": "En vous abonnant, vous acceptez de recevoir les courriels d’EduPro Diangal. Désabonnement possible en tout temps."
+  },
+  "footer": {
+    "catalogue": "Catalogue",
+    "resources": "Ressources",
+    "company": "EduPro Diangal",
+    "rights": "© {year} Edupro Diangal Inc. Tous droits réservés.",
+    "location": "Québec, Canada",
+    "recaptcha": "Ce site est protégé par reCAPTCHA. La <privacy>politique de confidentialité</privacy> et les <terms>conditions d’utilisation</terms> de Google s’appliquent."
+  }
+}

@@ -1,6 +1,7 @@
 import { getRequestConfig } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from './routing';
+import { isQuebec } from '@/lib/market';
 
 export default getRequestConfig(async ({ locale: localeArg }) => {
     // In some cases (like build time or early lifecycle), locale could be undefined
@@ -18,6 +19,7 @@ export default getRequestConfig(async ({ locale: localeArg }) => {
 
     // Load all necessary namespaces
     const namespaces = ['common', 'landing', 'auth', 'courses', 'categories', 'marketplace', 'enterprises', 'professionals', 'trainers', 'blog', 'careers', 'about', 'contact', 'legal', 'profile', 'admin', 'dashboard', 'errors'];
+    if (isQuebec) namespaces.push('quebec');
 
     const messages: Record<string, any> = {};
 
