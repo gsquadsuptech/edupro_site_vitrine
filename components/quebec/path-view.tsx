@@ -65,11 +65,15 @@ export async function QuebecPathView({ index }: { index: number }) {
             <p className="text-lg text-muted-foreground">{t(`pathPage.${kind}.programText`)}</p>
           </div>
           <ol className={`grid gap-8 md:grid-cols-2 ${isEntry ? "" : "lg:grid-cols-3"}`}>
-            {detail.courses.map((text, i) => (
-              <li key={text} className="rounded-xl border border-border bg-card p-8 transition-all hover:shadow-lg">
+            {detail.courses.map(({ subtitle, hours, text }, i) => (
+              <li key={text} className="flex flex-col rounded-xl border border-border bg-card p-8 transition-all hover:shadow-lg">
                 {!isEntry && <p className="mb-3 text-sm font-bold tracking-wide text-primary">{t("pathPage.course", { n: i + 1 })}</p>}
-                <h3 className="mb-3 text-xl font-bold">{path.points[i]}</h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">{text}</p>
+                <h3 className="mb-3 text-xl font-bold">
+                  {path.points[i]}
+                  {subtitle && <span className="mt-1 block text-base font-semibold text-muted-foreground">{subtitle}</span>}
+                </h3>
+                <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{text}</p>
+                {hours && <p className="mt-auto text-sm font-medium">{t("pathPage.hours", { hours })}</p>}
               </li>
             ))}
           </ol>
@@ -87,7 +91,13 @@ export async function QuebecPathView({ index }: { index: number }) {
             </div>
             <div className="rounded-xl border border-border bg-card p-8">
               <h2 className="mb-4 flex items-center gap-2 text-lg font-bold"><Target className="h-5 w-5 text-primary" />{t(`pathPage.${kind}.project`)}</h2>
-              <p className="text-sm leading-relaxed text-muted-foreground">{detail.project}</p>
+              {detail.project.title && <p className="mb-3 text-sm font-semibold">{detail.project.title}</p>}
+              {detail.project.text && <p className="text-sm leading-relaxed text-muted-foreground">{detail.project.text}</p>}
+              {detail.project.items && (
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  {detail.project.items.map((item) => <li key={item} className="flex items-start gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />{item}</li>)}
+                </ul>
+              )}
             </div>
             <div className="rounded-xl border border-border bg-card p-8">
               <h2 className="mb-4 flex items-center gap-2 text-lg font-bold"><Wrench className="h-5 w-5 text-primary" />{t("paths.toolsLabel")}</h2>

@@ -1,85 +1,83 @@
 /**
- * Présentation des parcours sur la vitrine Québec, tirée de la plaquette
- * « IA pour les Pros ». Même ordre que `paths.items` dans messages/fr/quebec.json,
- * qui fournit le titre, les noms des cours et les outils.
+ * Présentation des parcours sur la vitrine Québec, reprise du catalogue
+ * « IA pour les Pros » révisé pour le Québec. Même ordre que `paths.items` dans
+ * messages/fr/quebec.json, qui fournit le titre, les noms des cours et les outils.
  */
 export type PathDetail = {
   slug: string
   lead: string
   audience: string[]
-  /** Texte de chaque cours, dans l'ordre des `points` du parcours. */
-  courses: string[]
-  project: string
+  /** Un par `points` du parcours, dans le même ordre. */
+  courses: { subtitle?: string; hours?: string; text: string }[]
+  project: { title?: string; text?: string; items?: string[] }
 }
 
-export const entryCourse = {
-  slug: "comprendre-ia-sans-jargon",
-  lead: "Un cours d’introduction ouvert à tous, sans prérequis. Il donne à vos équipes une base commune avant les parcours par métier.",
-  audience: ["Tous les métiers", "Tous les niveaux", "Équipes qui hésitent encore entre deux parcours"],
-  courses: [
-    "Comprendre ce qu’est l’IA générative, où elle aide vraiment et où elle se trompe.",
-    "Repérer cinq situations de votre secteur où un outil d’IA peut servir.",
-    "Essayer ChatGPT ou Claude, Gemini et NotebookLM sur des tâches simples.",
-    "Pratiquer en groupe et poser ses questions en direct.",
-  ],
-  project: "Chaque personne repart avec une vision claire de l’IA et sait quel parcours métier suivre ensuite.",
-} satisfies PathDetail
-
 export const PATHS: PathDetail[] = [
-  entryCourse,
   {
-    slug: "ia-pour-les-commerciaux-vente",
-    lead: "Pour préparer ses relances, qualifier ses clients potentiels et rédiger ses propositions avec l’aide de l’IA.",
-    audience: ["Représentants et conseillers aux ventes", "Développement des affaires", "Responsables de comptes", "Directions des ventes", "Entrepreneurs"],
+    slug: "comprendre-ia-sans-jargon",
+    lead: "Donnez à toute l’équipe une base commune : ce que l’IA sait faire, ce qu’elle ne sait pas faire et comment l’utiliser sans exposer vos données.",
+    audience: ["Tous les métiers", "Tous les niveaux", "Équipes qui hésitent encore entre deux parcours"],
     courses: [
-      "Courriels, relances et comptes rendus de rencontre préparés avec l’IA.",
-      "Recherche et qualification de clients potentiels, propositions et réponses aux objections.",
-      "Votre système de vente : veille, analyse et positionnement d’expert.",
+      { text: "Comprendre ce qu’est l’IA générative, où elle aide vraiment et où elle se trompe." },
+      { text: "Repérer cinq situations de votre travail où l’IA peut servir." },
+      { text: "Essayer ChatGPT ou Claude, Gemini et NotebookLM, en retirant d’abord les renseignements à protéger." },
+      { text: "Pratiquer en groupe et poser ses questions en direct." },
     ],
-    project: "Un système de vente prêt à l’emploi, bâti sur vos propres clients et vos propres offres.",
+    project: { text: "Chaque personne sait rédiger une requête claire, vérifier la réponse obtenue et choisir son parcours métier." },
   },
   {
-    slug: "ia-pour-le-marketing-communication",
-    lead: "Pour produire des contenus, des campagnes et des visuels avec l’IA, sans perdre le ton de votre marque.",
-    audience: ["Marketing", "Communications", "Gestion de communauté", "Entrepreneurs"],
+    slug: "ia-vente-developpement-affaires",
+    lead: "Utilisez l’IA pour prospecter, préparer vos rencontres et conclure, sans perdre la relation avec vos clients.",
+    audience: ["Représentants", "Responsables du développement des affaires", "Chargés de comptes", "Responsables des ventes", "Entrepreneurs"],
     courses: [
-      "Rédaction de contenus et création de visuels avec l’IA.",
-      "Stratégie de contenu appuyée sur les données, campagnes par courriel et vidéos.",
-      "Votre système marketing automatisé et votre positionnement d’expert.",
+      { subtitle: "Courriels, relances et comptes rendus avec l’IA", hours: "10,5", text: "Rédiger vos courriels de prospection, préparer vos relances et monter vos comptes rendus, sans changer vos outils habituels." },
+      { subtitle: "L’IA au service de votre pipeline", hours: "11", text: "Trouver et qualifier des clients potentiels dans le respect de la loi anti-pourriel, puis bâtir une proposition convaincante." },
+      { subtitle: "Construire son système de vente augmenté par l’IA", hours: "14", text: "Mettre en place une veille automatisée, analyser vos résultats et partager les bonnes pratiques avec votre équipe." },
     ],
-    project: "Un système de production de contenu, réglé pour votre marque et réutilisable d’une campagne à l’autre.",
+    project: { title: "Mon système de vente augmenté par l’IA", items: ["Dix requêtes commerciales personnalisées", "Une proposition commerciale complète", "Une fiche de préparation de rencontre", "Un tableau de bord de veille", "Un plan d’action de 30 jours"] },
   },
   {
-    slug: "ia-pour-les-rh-recrutement",
-    lead: "Pour recruter, former et fidéliser avec l’aide de l’IA, en gardant l’humain au centre des décisions.",
-    audience: ["Directions des ressources humaines", "Acquisition de talents", "Conseillers RH", "Gestionnaires qui recrutent", "Fondateurs"],
+    slug: "ia-marketing-communications",
+    lead: "Produisez contenus, campagnes et visuels avec l’IA, sans perdre le ton de votre marque.",
+    audience: ["Équipes de marketing", "Équipes de communications", "Gestionnaires de communauté", "Entrepreneurs"],
     courses: [
-      "Offres d’emploi, recherche et tri de candidatures, entrevues, accueil et intégration.",
-      "Plans de formation, évaluations, rétroaction et stratégies de fidélisation.",
-      "Rapports RH automatisés, conformité et pilotage stratégique.",
+      { subtitle: "L’IA vous aide à produire vos contenus", hours: "10,5", text: "Rédiger publications, articles et infolettres, et créer des visuels professionnels sans perdre votre ton." },
+      { subtitle: "L’IA appuie votre stratégie marketing", hours: "11", text: "Définir vos audiences, améliorer vos campagnes par courriel, créer des vidéos et analyser vos résultats." },
+      { subtitle: "Construire sa machine marketing augmentée par l’IA", hours: "14", text: "Automatiser les étapes répétitives, analyser vos données et partager vos bonnes pratiques avec votre équipe." },
     ],
-    project: "Un ensemble d’outils RH prêt à servir, conçu à partir de vos postes et de vos pratiques.",
+    project: { title: "Ma machine marketing augmentée par l’IA", items: ["Une stratégie de contenu de trois mois", "Vingt requêtes marketing", "Un ensemble visuel de marque", "Une première vidéo", "Un processus automatisé et documenté", "Un rapport mensuel", "Un plan d’action de 30 jours"] },
   },
   {
-    slug: "ia-pour-la-finance-comptabilite",
-    lead: "Pour préparer analyses, budgets et rapports avec l’IA, et consacrer plus de temps au conseil et à la décision.",
+    slug: "ia-rh-recrutement",
+    lead: "Recrutez, formez et fidélisez avec l’aide de l’IA, en gardant l’humain au centre des décisions.",
+    audience: ["Directions des ressources humaines", "Conseillers en acquisition de talents", "Responsables RH", "Gestionnaires qui recrutent", "Fondateurs de jeunes entreprises"],
+    courses: [
+      { subtitle: "Recruter avec l’IA, décider en personne", hours: "11", text: "Rédiger des offres claires, structurer l’étude des candidatures et préparer vos entrevues, en gardant la décision entre vos mains." },
+      { subtitle: "L’IA au service de votre gestion des talents", hours: "10,5", text: "Développer les compétences de vos équipes, soutenir leur engagement et construire des plans de carrière." },
+      { subtitle: "Piloter les RH avec l’IA", hours: "14", text: "Automatiser vos rapports, suivre vos indicateurs et préparer vos décisions." },
+    ],
+    project: { title: "Mon système RH augmenté par l’IA", items: ["Une trousse de recrutement", "Un plan de formation type", "Une grille d’évaluation", "Un rapport RH automatisé", "Un tableau de bord stratégique", "Un plan d’action de 30 jours"] },
+  },
+  {
+    slug: "ia-finance-comptabilite",
+    lead: "Automatisez analyses, budgets et rapports avec l’IA, et passez d’un rôle financier opérationnel à un rôle stratégique.",
     audience: ["Directions des finances", "Comptables", "Contrôleurs", "Responsables financiers", "Directions administratives"],
     courses: [
-      "Tableaux de bord, analyses et repérage des anomalies avec l’IA.",
-      "Budgets, prévisions, scénarios et présentations financières.",
-      "Contrôle de gestion automatisé, veille réglementaire et analyse de documents.",
+      { subtitle: "L’IA calcule, analyse et rapporte", hours: "10,5", text: "Automatiser vos rapports, repérer les anomalies et produire des analyses de qualité." },
+      { subtitle: "L’IA comme copilote financier", hours: "10,5", text: "Préparer budgets, prévisions et scénarios, puis les présenter clairement à votre direction." },
+      { subtitle: "Construire son système d’analyse IA", hours: "14", text: "Organiser la conformité, la veille réglementaire et le contrôle de gestion." },
     ],
-    project: "Un système de suivi financier appliqué à vos propres tableaux, sans renseignements confidentiels.",
+    project: { title: "Mon système d’analyse financière augmenté par l’IA", items: ["Un tableau de bord financier automatisé", "Un modèle budgétaire à trois scénarios", "Une présentation à la direction", "Un système de contrôle de gestion", "L’analyse d’un document", "Un plan d’action de 30 jours"] },
   },
   {
-    slug: "ia-pour-les-managers-dirigeants",
-    lead: "Pour préparer ses réunions, suivre son équipe et appuyer ses décisions avec l’IA.",
-    audience: ["Gestionnaires", "Chefs d’équipe", "Directions", "Chefs de projet", "Dirigeants"],
+    slug: "ia-gestionnaires-dirigeants",
+    lead: "Pilotez vos équipes, vos réunions et vos décisions avec l’aide de l’IA.",
+    audience: ["Gestionnaires", "Chefs d’équipe et de service", "Chefs de projet", "Directions des opérations", "Directions générales"],
     courses: [
-      "Réunions, comptes rendus, suivi d’équipe et veille avec l’IA.",
-      "Vision stratégique, plans d’action, développement de l’équipe et présentations.",
-      "Système de pilotage, intelligence d’affaires et virage IA de l’organisation.",
+      { subtitle: "L’IA vous aide à y voir clair", hours: "10,5", text: "Piloter votre équipe avec des données fiables, préparer vos réunions et communiquer clairement." },
+      { subtitle: "L’IA au service de votre stratégie et de votre équipe", hours: "10,5", text: "Affiner votre vision, développer votre équipe et construire des présentations qui mobilisent." },
+      { subtitle: "Construire son système de pilotage augmenté par l’IA", hours: "14", text: "Automatiser vos rapports stratégiques, organiser l’intelligence d’affaires et fixer les règles d’usage de l’IA." },
     ],
-    project: "Un système de pilotage adapté à votre équipe, de la réunion hebdomadaire au plan d’action.",
+    project: { title: "Mon système de pilotage augmenté par l’IA", items: ["Un tableau de bord de pilotage", "Un plan stratégique de 90 jours", "Un système d’intelligence d’affaires", "La feuille de route IA de l’organisation", "Une présentation au conseil d’administration", "Un plan d’action de 30 jours"] },
   },
 ]

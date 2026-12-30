@@ -50,7 +50,7 @@
     "subtitle": "« IA pour les Pros » est conçu avec Algorix Solutions pour des équipes sans profil technique, qui veulent des résultats dans leur travail courant.",
     "items": [
       { "title": "Par métier", "lead": "Vos dossiers, vos tâches", "text": "Chaque parcours part du travail réel d’une fonction et se termine par un projet appliqué.", "note": "Exemple : une séquence de prospection prête à envoyer" },
-      { "title": "En direct et en ligne", "lead": "70 % en ligne, 30 % en atelier", "text": "Vos équipes avancent à leur rythme, puis pratiquent en atelier avec une formatrice ou un formateur.", "note": "Aussi offert en format intensif, dans vos locaux" },
+      { "title": "En direct et en ligne", "lead": "Environ 75 % en ligne, 25 % en atelier", "text": "Vos équipes avancent à leur rythme, puis pratiquent en atelier avec une formatrice ou un formateur.", "note": "Aussi offert en format intensif, dans vos locaux" },
       { "title": "Preuves à l’appui", "lead": "Progression, résultats, attestations", "text": "La plateforme conserve la progression et les résultats de chaque personne. Vos rapports sont prêts à exporter.", "note": "Attestation EduPro Diangal × Algorix à la réussite" }
     ]
   },
@@ -60,19 +60,19 @@
     "cta": "Voir le parcours",
     "items": [
       { "tag": "COURS D’ENTRÉE · 3 SEMAINES", "title": "Comprendre l’IA sans jargon technique", "points": ["Ce que l’IA générative fait, et ne fait pas", "Cinq cas d’usage concrets", "Premiers pas avec les outils", "Un atelier en direct par semaine"], "boxLabel": "Pour qui", "box": "Tous les métiers, tous les niveaux" },
-      { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour les Commerciaux & Vente", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Gemini, ChatGPT ou Claude, Perplexity, Apollo.io, Gamma" },
-      { "tag": "PARCOURS 2 · 6 SEMAINES", "title": "IA pour le Marketing & Communication", "points": ["Fini de créer à la main", "De l’audience à la conversion", "La marque incontournable"], "box": "ChatGPT ou Claude, Gemini, Canva, HeyGen, Perplexity" },
-      { "tag": "PARCOURS 3 · 6 SEMAINES", "title": "IA pour les RH & Recrutement", "points": ["Fini de se noyer dans les CV", "Former, engager, fidéliser", "Le DRH augmenté"], "box": "ChatGPT ou Claude, Gemini, Manatal, Perplexity, Gamma" },
-      { "tag": "PARCOURS 4 · 6 SEMAINES", "title": "IA pour la Finance & Comptabilité", "points": ["Fini de passer des heures sur les chiffres", "Décider avec précision", "Le financier augmenté"], "box": "Gemini dans Sheets, ChatGPT ou Claude, Perplexity, NotebookLM, Gamma" },
-      { "tag": "PARCOURS 5 · 6 SEMAINES", "title": "IA pour les Managers & Dirigeants", "points": ["Fini de décider dans le flou", "Leader augmenté", "Le dirigeant incontournable"], "box": "ChatGPT ou Claude, Gemini, Perplexity, NotebookLM, Gamma" }
+      { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour la vente et le développement des affaires", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Gemini, ChatGPT ou Claude, Perplexity, Apollo.io, Gamma, Notion" },
+      { "tag": "PARCOURS 2 · 6 SEMAINES", "title": "IA pour le marketing et les communications", "points": ["Fini de créer à la main", "De l’audience à la conversion", "La marque incontournable"], "box": "ChatGPT ou Claude, Gemini, Canva, HeyGen, Perplexity" },
+      { "tag": "PARCOURS 3 · 6 SEMAINES", "title": "IA pour les RH et le recrutement", "points": ["Fini de se noyer dans les CV", "Former, engager, fidéliser", "La direction RH augmentée"], "box": "ChatGPT ou Claude, Gemini, Perplexity, Gamma" },
+      { "tag": "PARCOURS 4 · 6 SEMAINES", "title": "IA pour la finance et la comptabilité", "points": ["Fini de passer des heures sur les chiffres", "Décider avec précision", "Le financier augmenté"], "box": "Gemini dans Google Sheets, ChatGPT ou Claude, Perplexity, NotebookLM, Gamma" },
+      { "tag": "PARCOURS 5 · 6 SEMAINES", "title": "IA pour les gestionnaires et les dirigeants", "points": ["Fini de décider dans le flou", "Leader augmenté", "Le dirigeant incontournable"], "box": "ChatGPT ou Claude, Gemini, Perplexity, NotebookLM, Gamma" }
     ]
   },
   "format": {
     "title": "Le format en chiffres",
     "items": [
-      { "value": "70 %", "label": "EN LIGNE", "text": "À faire au moment qui convient" },
-      { "value": "30 %", "label": "EN ATELIER", "text": "En direct, avec une personne formatrice" },
-      { "value": "3", "label": "COURS PAR PARCOURS", "text": "Deux semaines chacun" },
+      { "value": "75 %", "label": "EN LIGNE", "text": "À faire au moment qui convient" },
+      { "value": "25 %", "label": "EN ATELIER", "text": "En direct, avec une personne formatrice" },
+      { "value": "3", "label": "COURS PAR PARCOURS", "text": "Deux semaines chacun, environ 35 heures en tout" },
       { "value": "2 jours", "label": "PAR COURS EN INTENSIF", "text": "12 à 14 heures de pratique en entreprise" },
       { "value": "70 %", "label": "SEUIL DE RÉUSSITE", "text": "Exigé pour chaque cours" },
       { "value": "1", "label": "PROJET FINAL", "text": "Réalisé à partir de votre travail" }
@@ -93,7 +93,7 @@
       { "title": "JE REPRÉSENTE UNE INSTITUTION", "text": "Cégeps, organismes et cabinets · Offre en marque blanche", "cta": "Parler partenariat" },
       { "title": "JE SUIS FORMATRICE OU FORMATEUR", "text": "Animation d’ateliers en français au Québec", "cta": "Proposer ma candidature" }
     ],
-    "reassurances": ["Aucun prérequis technique", "Plateforme et soutien en français", "Attestation à la réussite de chaque parcours", "Rapports de formation exportables"]
+    "reassurances": ["Aucun prérequis technique", "Plateforme et soutien en français", "Attestation pour chaque cours réussi", "Rapports de formation exportables"]
   },
   "newsletter": { "title": "Recevez notre infolettre", "subtitle": "Nouveaux parcours, dates d’ateliers et conseils pratiques sur l’IA au travail.", "placeholder": "Votre courriel", "cta": "M’abonner", "submitting": "Inscription...", "success": "Merci, votre abonnement est enregistré.", "error": "L’abonnement n’a pas fonctionné. Réessayez dans quelques instants.", "unsubscribe": "En vous abonnant, vous acceptez de recevoir les courriels d’EduPro Diangal. Désabonnement possible en tout temps." },
   "footer": {
@@ -110,16 +110,17 @@
     "seeProgram": "Voir le programme",
     "facts": "En bref",
     "course": "COURS {n} · 2 SEMAINES",
+    "hours": "Environ {hours} heures",
     "audience": "À qui s’adresse ce parcours",
-    "toolsNote": "Outils gratuits ou offerts en version gratuite pour la plupart. La liste peut évoluer.",
+    "toolsNote": "Certains exercices demandent un forfait payant, à prévoir en plus. Nous le précisons avant l’inscription.",
     "ctaTitle": "Former votre équipe",
     "others": "Les autres parcours",
     "path": {
       "facts": [
         { "title": "3 cours", "text": "Deux semaines chacun" },
-        { "title": "6 semaines", "text": "Aussi offert en format intensif" },
-        { "title": "70 % en ligne, 30 % en atelier", "text": "Ateliers en direct, en français" },
-        { "title": "Attestation à la réussite", "text": "Seuil de 70 % par cours" }
+        { "title": "6 semaines, environ 35 heures", "text": "Aussi offert en format intensif" },
+        { "title": "Environ 75 % en ligne, 25 % en atelier", "text": "Ateliers en direct, en français" },
+        { "title": "Attestation EduPro Diangal × Algorix", "text": "Pour chaque cours réussi à 70 %, et pour le parcours" }
       ],
       "programTitle": "Le programme",
       "programText": "Trois cours de deux semaines, puis un projet appliqué à votre travail.",
@@ -129,7 +130,7 @@
     "entry": {
       "facts": [
         { "title": "1 cours", "text": "À suivre avant les parcours par métier" },
-        { "title": "3 semaines", "text": "En groupe" },
+        { "title": "3 semaines, environ 9 heures", "text": "En groupe" },
         { "title": "En ligne et en direct", "text": "Un atelier par semaine" },
         { "title": "Aucun prérequis", "text": "Aucune connaissance technique demandée" }
       ],
@@ -222,11 +223,11 @@
           "placeholder": "Sélectionnez",
           "options": [
             "Cours d’entrée : comprendre l’IA",
-            "Commerciaux et vente",
-            "Marketing et communication",
+            "Vente et développement des affaires",
+            "Marketing et communications",
             "RH et recrutement",
             "Finance et comptabilité",
-            "Managers et dirigeants",
+            "Gestionnaires et dirigeants",
             "Plusieurs parcours, ou à déterminer"
           ]
         },
@@ -287,7 +288,7 @@
       "subtitle": "Six situations courantes, et ce que nous prévoyons pour chacune.",
       "answer": "Notre réponse",
       "items": [
-        { "title": "Des horaires chargés", "text": "Libérer toute une équipe pendant plusieurs jours est rarement possible.", "answer": "70 % du parcours se fait en ligne, au moment qui convient à chaque personne." },
+        { "title": "Des horaires chargés", "text": "Libérer toute une équipe pendant plusieurs jours est rarement possible.", "answer": "Environ 75 % du parcours se fait en ligne, au moment qui convient à chaque personne." },
         { "title": "Des niveaux différents", "text": "Certaines personnes utilisent déjà l’IA, d’autres n’ont jamais ouvert un de ces outils.", "answer": "Un cours d’entrée de trois semaines donne la même base à tout le monde." },
         { "title": "Des besoins par service", "text": "Les ventes, les ressources humaines et la finance n’ont pas les mêmes tâches.", "answer": "Cinq parcours distincts, un par métier, à combiner selon vos services." },
         { "title": "Des équipes réparties", "text": "Vos succursales et vos équipes en télétravail doivent suivre la même formation.", "answer": "Le même contenu et la même attestation, en ligne comme sur place." },
@@ -306,9 +307,9 @@
           "lead": "6 semaines par parcours",
           "for": "Pour les équipes réparties ou difficiles à libérer",
           "points": [
-            "70 % en ligne, à son rythme",
-            "30 % en ateliers en direct",
-            "Trois cours de deux semaines",
+            "Environ 75 % en ligne, à son rythme",
+            "Environ 25 % en ateliers en direct",
+            "Trois cours de deux semaines, environ 35 heures",
             "Un projet final par personne"
           ]
         },
@@ -348,7 +349,7 @@
       "items": [
         { "title": "Le suivi de vos équipes", "text": "La progression et les résultats de chaque personne, conservés sur la plateforme." },
         { "title": "Des rapports à exporter", "text": "De quoi rendre compte à votre direction et garder une trace des formations suivies." },
-        { "title": "Une attestation par personne", "text": "Remise à la réussite, au seuil de 70 % par cours, au nom d’EduPro Diangal et d’Algorix." }
+        { "title": "Une attestation par personne", "text": "Remise pour chaque cours réussi à 70 %, au nom d’EduPro Diangal et d’Algorix, avec le nombre d’heures." }
       ]
     },
     "faq": {
@@ -358,7 +359,7 @@
         { "q": "Combien coûte une formation ?", "a": "Le prix est établi sur soumission, selon le nombre de personnes, le lieu et le nombre de parcours choisis." },
         { "q": "La formation compte-t-elle pour la Loi du 1 % ?", "a": "La loi vise les employeurs dont la masse salariale dépasse 2 M$. Nous vous remettons les attestations et les rapports à joindre à votre dossier. L’admissibilité de vos dépenses dépend de votre situation : validez-la avec votre comptable ou auprès de la Commission des partenaires du marché du travail." },
         { "q": "Tout se passe-t-il en français ?", "a": "Oui : les cours, la plateforme, les ateliers et le soutien par courriel sont en français. Certains outils d’IA utilisés en exercice peuvent afficher des menus en anglais." },
-        { "q": "Quels outils faut-il prévoir ?", "a": "Un ordinateur et une connexion Internet. Les parcours s’appuient sur des outils gratuits ou offerts en version gratuite, comme ChatGPT, Claude, Gemini et Perplexity." },
+        { "q": "Quels outils faut-il prévoir ?", "a": "Un ordinateur et une connexion Internet. Les parcours utilisent surtout ChatGPT ou Claude, Gemini et Perplexity, puis des outils propres à chaque métier. Certains exercices demandent un forfait payant : nous le précisons avant l’inscription." },
         { "q": "Pouvons-nous travailler sur nos propres dossiers ?", "a": "Oui, c’est le but des ateliers. Retirez d’abord les renseignements personnels et confidentiels des documents utilisés." }
       ]
     },
