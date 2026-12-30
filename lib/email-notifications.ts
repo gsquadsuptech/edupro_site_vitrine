@@ -5,8 +5,8 @@ import { isQuebec } from "@/lib/market"
 
 // Boite qui recoit les formulaires. CONTACT_EMAIL (variable serveur) permet a
 // la vitrine Quebec d'avoir la sienne ; sans elle, rien ne change.
-const RECIPIENT = process.env.CONTACT_EMAIL || 'contact@edupro.africa'
-const BRAND = isQuebec ? 'EduPro Diangal' : 'EduPro'
+export const RECIPIENT = process.env.CONTACT_EMAIL || 'contact@edupro.africa'
+export const BRAND = isQuebec ? 'EduPro Diangal' : 'EduPro'
 
 interface EmailNotificationOptions {
     type: 'investor' | 'trainer' | 'demo' | 'contact' | 'newsletter' | 'spontaneous'

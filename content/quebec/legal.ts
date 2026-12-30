@@ -15,7 +15,8 @@ export const LEGAL_DRAFT = true
 export type LegalSection = { title: string; body: (string | string[])[] }
 export type LegalDocument = { title: string; description: string; intro: string; sections: LegalSection[] }
 
-const EMAIL = `${quebecContactEmail} [[adresse à confirmer]]`
+/** Aussi affiché sur la page Contact. Retirer la mention une fois l’adresse confirmée. */
+export const EMAIL = `[${quebecContactEmail}](mailto:${quebecContactEmail}) [[adresse à confirmer]]`
 
 export const notice: LegalDocument = {
   title: "Mentions légales",

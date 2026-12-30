@@ -13,6 +13,8 @@ import Link from "next/link"
 import { Checkbox } from "@/components/ui/checkbox"
 import { useRecaptcha } from "@/components/marketing/recaptcha-provider"
 import { useTranslations } from "next-intl"
+import { PrivacyNote } from "@/components/quebec/privacy-note"
+import { isQuebec } from "@/lib/market"
 
 interface TrainerApplicationFormProps {
   isBootcamp?: boolean
@@ -22,7 +24,7 @@ export function TrainerApplicationForm({ isBootcamp = false }: TrainerApplicatio
   const params = useParams()
   const locale = (params?.locale as string) || 'fr'
   const { executeRecaptcha, isLoaded: recaptchaLoaded } = useRecaptcha()
-  const t = useTranslations("trainers.application")
+  const t = useTranslations(isQuebec ? "quebec.trainerApplication" : "trainers.application")
 
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
@@ -313,54 +315,57 @@ export function TrainerApplicationForm({ isBootcamp = false }: TrainerApplicatio
           />
         </div>
 
-        <div className="space-y-4">
-          <div className="rounded-lg border border-border bg-muted/50 p-4">
-            <div className="flex items-start space-x-3">
-              <Checkbox
-                id="bootcamp"
-                checked={formData.bootcamp}
-                onCheckedChange={(checked) => handleCheckboxChange('bootcamp', checked as boolean)}
-                className="mt-1"
-              />
-              <div className="space-y-1">
-                <Label
-                  htmlFor="bootcamp"
-                  className="text-sm font-medium leading-none cursor-pointer"
-                >
-                  {t("form.fields.bootcamp.label")}
-                </Label>
-                <p className="text-xs text-muted-foreground">
-                  {t("form.fields.bootcamp.description")}
-                </p>
+        {/* Bootcamp et certification payante : offres de la vitrine Afrique. */}
+        {!isQuebec && (
+          <div className="space-y-4">
+            <div className="rounded-lg border border-border bg-muted/50 p-4">
+              <div className="flex items-start space-x-3">
+                <Checkbox
+                  id="bootcamp"
+                  checked={formData.bootcamp}
+                  onCheckedChange={(checked) => handleCheckboxChange('bootcamp', checked as boolean)}
+                  className="mt-1"
+                />
+                <div className="space-y-1">
+                  <Label
+                    htmlFor="bootcamp"
+                    className="text-sm font-medium leading-none cursor-pointer"
+                  >
+                    {t("form.fields.bootcamp.label")}
+                  </Label>
+                  <p className="text-xs text-muted-foreground">
+                    {t("form.fields.bootcamp.description")}
+                  </p>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div className="rounded-lg border border-border bg-muted/50 p-4">
-            <div className="flex items-start space-x-3">
-              <Checkbox
-                id="wants_certification"
-                checked={formData.wants_certification}
-                onCheckedChange={(checked) => handleCheckboxChange('wants_certification', checked as boolean)}
-                className="mt-1"
-              />
-              <div className="space-y-1">
-                <Label
-                  htmlFor="wants_certification"
-                  className="text-sm font-medium leading-none cursor-pointer"
-                >
-                  {t("form.fields.certification.label")}
-                </Label>
-                <p className="text-xs text-muted-foreground">
-                  {t("form.fields.certification.price")}
-                </p>
-                <p className="text-xs text-muted-foreground mt-1">
-                  {t("form.fields.certification.includes")}
-                </p>
+            <div className="rounded-lg border border-border bg-muted/50 p-4">
+              <div className="flex items-start space-x-3">
+                <Checkbox
+                  id="wants_certification"
+                  checked={formData.wants_certification}
+                  onCheckedChange={(checked) => handleCheckboxChange('wants_certification', checked as boolean)}
+                  className="mt-1"
+                />
+                <div className="space-y-1">
+                  <Label
+                    htmlFor="wants_certification"
+                    className="text-sm font-medium leading-none cursor-pointer"
+                  >
+                    {t("form.fields.certification.label")}
+                  </Label>
+                  <p className="text-xs text-muted-foreground">
+                    {t("form.fields.certification.price")}
+                  </p>
+                  <p className="text-xs text-muted-foreground mt-1">
+                    {t("form.fields.certification.includes")}
+                  </p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        )}
 
         <Button
           type="submit"
@@ -376,6 +381,7 @@ export function TrainerApplicationForm({ isBootcamp = false }: TrainerApplicatio
             t("form.submit.send")
           )}
         </Button>
+        {isQuebec && <PrivacyNote />}
       </form>
     </div>
   )

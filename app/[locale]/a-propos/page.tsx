@@ -7,8 +7,16 @@ import { ValuesSection } from "@/components/marketing/sections/about/values-sect
 import { JoinSection } from "@/components/marketing/sections/about/join-section"
 import { ContactSection } from "@/components/marketing/sections/about/contact-section"
 import { FinalCTASection } from "@/components/marketing/sections/about/final-cta-section"
+import { QuebecAboutView } from "@/components/quebec/about-view"
+import { isQuebec } from "@/lib/market"
+import quebecMessages from "@/messages/fr/quebec.json"
+import type { Metadata } from "next"
+
+export const metadata: Metadata = isQuebec ? quebecMessages.aboutPage.meta : {}
 
 export default function AProposPage() {
+  if (isQuebec) return <QuebecAboutView />
+
   return (
     <>
       <HeroSection />

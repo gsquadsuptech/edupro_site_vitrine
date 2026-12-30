@@ -363,5 +363,138 @@
       ]
     },
     "cta": { "title": "Parlez-nous de votre équipe", "text": "Dites-nous combien de personnes vous voulez former et dans quels métiers. Nous préparons la démonstration à partir de votre situation." }
+  },
+  "privacyNote": "Vos renseignements servent seulement à traiter votre demande. <link>Politique de confidentialité</link>",
+  "aboutPage": {
+    "meta": { "title": "À propos", "description": "EduPro Diangal forme les équipes du Québec à l’IA, métier par métier et en français." },
+    "title": "Enseigner l’IA à partir du travail réel",
+    "subtitle": "EduPro Diangal forme les équipes du Québec à l’IA, métier par métier et en français.",
+    "imageAlt": "Trois collègues travaillent côte à côte devant leurs ordinateurs",
+    "story": [
+      { "title": "Un nom qui dit notre métier", "text": "« Diangal » veut dire « enseigner » en wolof, une langue parlée surtout en Afrique de l’Ouest. EduPro est une plateforme de formation professionnelle née en Afrique ; Edupro Diangal Inc. l’adapte aux entreprises d’ici. [[lien exact entre EduPro et Edupro Diangal Inc., et date de création]]" },
+      { "title": "Un catalogue conçu avec des spécialistes de l’IA", "text": "« IA pour les Pros » est conçu avec Algorix Solutions, une entreprise spécialisée en intelligence artificielle. EduPro Diangal apporte la plateforme et le suivi pédagogique, Algorix son expérience des outils." },
+      { "title": "L’équipe", "text": "[[nom, rôle, photo et courte présentation des personnes à afficher]]" }
+    ],
+    "principlesTitle": "Ce qui guide nos formations",
+    "principles": [
+      { "title": "Partir du métier", "text": "Un exemple tiré de votre travail vaut mieux qu’une démonstration générale. Chaque parcours suit les tâches d’une fonction." },
+      { "title": "Pratiquer avec quelqu’un", "text": "La théorie se voit en ligne. Les ateliers servent à essayer, à poser des questions et à corriger." },
+      { "title": "Garder une preuve", "text": "Progression, résultats et attestations sont conservés pour chaque personne formée." }
+    ],
+    "ctaTitle": "Parlons de votre équipe",
+    "ctaText": "Dites-nous ce que font vos équipes. Nous vous montrerons le parcours qui s’en approche le plus.",
+    "contact": "Nous écrire"
+  },
+  "contactPage": {
+    "meta": { "title": "Contact", "description": "Écrivez à l’équipe d’EduPro Diangal, en français, par courriel ou par formulaire." },
+    "title": "Nous écrire",
+    "subtitle": "Une question sur un parcours, un partenariat ou votre formation en cours ? Écrivez-nous.",
+    "email": { "title": "Par courriel", "text": "Nous répondons en français, aux heures du Québec." },
+    "demo": { "title": "Vous voulez voir la formation ?", "text": "Le formulaire de démonstration nous donne tout de suite les bons renseignements.", "link": "Demander une démo" },
+    "trainers": { "title": "Vous voulez animer des ateliers ?", "text": "Envoyez-nous votre candidature et votre CV.", "link": "Proposer ma candidature" },
+    "form": {
+      "title": "Envoyez-nous un message",
+      "fields": {
+        "firstname": {
+          "label": "Prénom",
+          "placeholder": "Camille"
+        },
+        "lastname": {
+          "label": "Nom",
+          "placeholder": "Tremblay"
+        },
+        "email": {
+          "label": "Courriel",
+          "placeholder": "nom@entreprise.ca"
+        },
+        "subject": {
+          "label": "Sujet",
+          "placeholder": "Sélectionnez un sujet",
+          "options": {
+            "Question sur une formation": "Question sur une formation",
+            "Partenariat": "Partenariat",
+            "Soutien technique": "Soutien technique",
+            "Renseignements personnels": "Renseignements personnels",
+            "Autre": "Autre"
+          }
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Comment pouvons-nous vous aider ?"
+        }
+      },
+      "submit": {
+        "sending": "Envoi en cours...",
+        "send": "Envoyer le message"
+      },
+      "success": { "title": "Message envoyé", "message": "Merci. Notre équipe vous répondra par courriel.", "sendAnother": "Envoyer un autre message" },
+      "errors": {
+        "subjectRequired": "Choisissez un sujet.",
+        "recaptchaNotLoaded": "La vérification de sécurité n’est pas encore prête. Patientez quelques instants.",
+        "recaptchaError": "La vérification de sécurité n’a pas fonctionné. Réessayez.",
+        "submitError": "Le message n’a pas pu être envoyé. Réessayez dans quelques instants.",
+        "genericError": "Une erreur est survenue. Réessayez dans quelques instants."
+      }
+    }
+  },
+  "trainerApplication": {
+    "meta": { "title": "Animer nos ateliers", "description": "Proposez votre candidature pour animer des ateliers sur l’IA, en français, au Québec." },
+    "title": "Votre candidature",
+    "subtitle": "Les champs marqués d’un astérisque sont obligatoires",
+    "page": { "title": "Animer nos ateliers", "subtitle": "Vous connaissez un métier et vous y utilisez l’IA ? Proposez-nous d’animer des ateliers en français, en ligne ou sur place." },
+    "form": {
+      "fields": {
+        "firstName": {
+          "label": "Prénom *",
+          "placeholder": "Ex. : Camille"
+        },
+        "lastName": {
+          "label": "Nom *",
+          "placeholder": "Ex. : Tremblay"
+        },
+        "email": {
+          "label": "Courriel *",
+          "placeholder": "nom@exemple.ca"
+        },
+        "phone": {
+          "label": "Téléphone",
+          "placeholder": "514 555-0123"
+        },
+        "experienceYears": {
+          "label": "Années d’expérience",
+          "placeholder": "Sélectionnez",
+          "options": {
+            "0": "Moins de 1 an",
+            "1": "1 à 2 ans",
+            "3": "3 à 5 ans",
+            "6": "6 à 10 ans",
+            "11": "Plus de 10 ans"
+          }
+        },
+        "specialties": {
+          "label": "Métiers et domaines d’expertise *",
+          "placeholder": "Ex. : ventes, marketing, ressources humaines, finance, gestion",
+          "hint": "Séparez vos domaines par des virgules. Indiquez aussi votre région."
+        },
+        "cv": {
+          "label": "CV * (PDF, DOC ou DOCX, 5 Mo au maximum)"
+        },
+        "coverLetter": {
+          "label": "Présentation *",
+          "placeholder": "Votre expérience en animation, votre usage de l’IA et vos disponibilités"
+        }
+      },
+      "submit": {
+        "sending": "Envoi en cours...",
+        "send": "Envoyer ma candidature"
+      },
+      "success": { "title": "Candidature envoyée", "message": "Merci. Notre équipe étudiera votre candidature et vous écrira par courriel.", "backHome": "Retour à l’accueil" },
+      "errors": {
+        "recaptchaNotLoaded": "La vérification de sécurité n’est pas encore prête. Patientez quelques instants.",
+        "recaptchaError": "La vérification de sécurité n’a pas fonctionné. Réessayez.",
+        "submitError": "La candidature n’a pas pu être envoyée. Réessayez dans quelques instants.",
+        "genericError": "Une erreur est survenue. Réessayez dans quelques instants."
+      }
+    }
   }
 }

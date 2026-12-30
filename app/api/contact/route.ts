@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server"
 import { verifyRecaptchaToken } from "@/lib/recaptcha"
+import { BRAND, RECIPIENT } from "@/lib/email-notifications"
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -76,8 +77,8 @@ export async function POST(request: NextRequest) {
                 'Content-Type': 'application/json',
             },
             body: JSON.stringify({
-                from: `EduPro Contact Form <${RESEND_FROM_EMAIL}>`,
-                to: ['contact@edupro.africa'],
+                from: `${BRAND} Contact Form <${RESEND_FROM_EMAIL}>`,
+                to: [RECIPIENT],
                 reply_to: email,
                 subject: emailSubject,
                 html: emailContent,

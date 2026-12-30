@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 import { AlertTriangle } from "lucide-react"
 import { getLocale } from "next-intl/server"
 import { Container } from "@/components/marketing/container"
+import { RichText } from "@/components/quebec/rich-text"
 import { LEGAL_DRAFT, type LegalDocument } from "@/content/quebec/legal"
 
 export const legalMetadata = (doc: LegalDocument): Metadata => ({
@@ -10,21 +10,6 @@ export const legalMetadata = (doc: LegalDocument): Metadata => ({
   description: doc.description,
   ...(LEGAL_DRAFT && { robots: { index: false } }),
 })
-
-/** Rend `[[à compléter]]` et `[texte](adresse)` (syntaxe de content/quebec/legal.ts). */
-function Text({ children, locale }: { children: string; locale: string }) {
-  return children.split(/(\[\[.*?\]\]|\[.*?\]\(.*?\))/).map((part, i) => {
-    if (part.startsWith("[[")) {
-      return <mark key={i} className="rounded bg-yellow-200 px-1 font-medium text-yellow-950">À compléter : {part.slice(2, -2)}</mark>
-    }
-    const link = part.match(/^\[(.*?)\]\((.*?)\)$/)
-    if (!link) return part
-    const className = "font-medium text-primary underline underline-offset-4"
-    return link[2].startsWith("/")
-      ? <Link key={i} href={`/${locale}${link[2]}`} className={className}>{link[1]}</Link>
-      : <a key={i} href={link[2]} target="_blank" rel="noopener noreferrer" className={className}>{link[1]}</a>
-  })
-}
 
 export async function QuebecLegalView({ doc }: { doc: LegalDocument }) {
   const locale = await getLocale()
@@ -45,7 +30,7 @@ export async function QuebecLegalView({ doc }: { doc: LegalDocument }) {
                 <p><strong>Brouillon.</strong> Ce texte doit être complété et validé par un avocat avant la mise en ligne.</p>
               </div>
             )}
-            <p className="mb-2 text-sm text-muted-foreground"><Text locale={locale}>En vigueur le [[date]]. Dernière mise à jour : [[date]].</Text></p>
+            <p className="mb-2 text-sm text-muted-foreground"><RichText locale={locale}>En vigueur le [[date]]. Dernière mise à jour : [[date]].</RichText></p>
             <p className="mb-10 text-lg leading-relaxed">{doc.intro}</p>
             {doc.sections.map((section) => (
               <section key={section.title} className="mb-10">
@@ -53,10 +38,10 @@ export async function QuebecLegalView({ doc }: { doc: LegalDocument }) {
                 <div className="space-y-4 leading-relaxed text-muted-foreground">
                   {section.body.map((block, i) => Array.isArray(block) ? (
                     <ul key={i} className="list-disc space-y-2 pl-6">
-                      {block.map((item) => <li key={item}><Text locale={locale}>{item}</Text></li>)}
+                      {block.map((item) => <li key={item}><RichText locale={locale}>{item}</RichText></li>)}
                     </ul>
                   ) : (
-                    <p key={i}><Text locale={locale}>{block}</Text></p>
+                    <p key={i}><RichText locale={locale}>{block}</RichText></p>
                   ))}
                 </div>
               </section>
