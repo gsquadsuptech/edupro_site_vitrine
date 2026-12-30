@@ -73,7 +73,7 @@
       { "value": "75 %", "label": "EN LIGNE", "text": "À faire au moment qui convient" },
       { "value": "25 %", "label": "EN ATELIER", "text": "En direct, avec une personne formatrice" },
       { "value": "3", "label": "COURS PAR PARCOURS", "text": "Deux semaines chacun, environ 35 heures en tout" },
-      { "value": "2 jours", "label": "PAR COURS EN INTENSIF", "text": "12 à 14 heures de pratique en entreprise" },
+      { "value": "3 jours", "label": "PAR PARCOURS EN INTENSIF", "text": "Un jour par cours, environ 7 heures par jour" },
       { "value": "70 %", "label": "SEUIL DE RÉUSSITE", "text": "Exigé pour chaque cours" },
       { "value": "1", "label": "PROJET FINAL", "text": "Réalisé à partir de votre travail" }
     ]
@@ -278,8 +278,8 @@
       ],
       "stats": [
         { "value": "8 à 15", "label": "Personnes par groupe" },
-        { "value": "2 jours", "label": "Par cours en intensif" },
-        { "value": "12 à 14 h", "label": "De pratique par cours en intensif" },
+        { "value": "3 jours", "label": "Par parcours en intensif" },
+        { "value": "Environ 7 h", "label": "De pratique par jour en intensif" },
         { "value": "70 %", "label": "Seuil de réussite par cours" }
       ]
     },
@@ -315,22 +315,22 @@
         },
         {
           "title": "Intensif dans vos locaux",
-          "lead": "3 blocs de 2 jours",
+          "lead": "3 jours par parcours",
           "for": "Pour former une équipe ensemble, sur vos cas réels",
           "points": [
-            "Théorie en ligne avant chaque bloc",
-            "12 à 14 heures de pratique par cours",
-            "Blocs espacés de 2 à 4 semaines",
+            "Théorie en ligne avant les ateliers",
+            "Un jour par cours, environ 7 heures par jour",
+            "Dates choisies avec vous",
             "Groupes de 8 à 15 personnes"
           ]
         },
         {
           "title": "Formule condensée",
-          "lead": "3 ou 5 jours",
+          "lead": "5 jours par parcours",
           "for": "Pour un besoin pressant ou un seul cours",
           "points": [
             "Un parcours complet en 5 jours consécutifs",
-            "Ou un cours en 3 jours, puis 4 à 6 semaines d’accompagnement à distance",
+            "Ou un seul cours, selon votre besoin",
             "Offerte sur demande"
           ]
         }
@@ -340,7 +340,7 @@
       "title": "Comment se déroule un intensif",
       "items": [
         { "title": "Avant, en ligne", "text": "Vidéos, questionnaires et exercices pour acquérir la base, chaque personne à son rythme." },
-        { "title": "Pendant, dans vos locaux", "text": "Deux jours par cours consacrés à la pratique : ateliers, cas de votre entreprise et mises en situation." },
+        { "title": "Pendant, dans vos locaux", "text": "Un jour par cours consacré à la pratique : ateliers, cas de votre entreprise et mises en situation." },
         { "title": "Après, à distance", "text": "Un accompagnement pour ancrer les acquis, jusqu’à la remise du projet final." }
       ]
     },
