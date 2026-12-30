@@ -28,6 +28,8 @@ export async function QuebecFooter() {
         { href: `${home}/a-propos`, label: t("nav.about") },
         { href: `${home}/contact`, label: t("nav.contact") },
         { href: `${home}/mentions-legales`, label: t("nav.legal") },
+        { href: `${home}/confidentialite`, label: t("nav.privacy") },
+        { href: `${home}/conditions`, label: t("nav.terms") },
       ],
     },
   ]

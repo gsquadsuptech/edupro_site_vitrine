@@ -7,3 +7,9 @@
  * demande une nouvelle image, pas seulement un redémarrage.
  */
 export const isQuebec = process.env.NEXT_PUBLIC_MARKET === "quebec"
+
+/**
+ * Coordonnées affichées par la vitrine Québec. PROVISOIRE : le domaine
+ * eduprodiangal.ca n'est ni confirmé ni réservé. À changer ici seulement.
+ */
+export const quebecContactEmail = "contact@eduprodiangal.ca"

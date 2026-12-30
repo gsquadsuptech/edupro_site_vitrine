@@ -1,4 +1,9 @@
+import type { Metadata } from "next"
 import { notFound } from "next/navigation"
+import { QuebecPathView } from "@/components/quebec/path-view"
+import { PATHS } from "@/content/quebec/paths"
+import { isQuebec } from "@/lib/market"
+import quebecMessages from "@/messages/fr/quebec.json"
 import { ParcoursHero } from "@/components/marketing/sections/parcours/hero-section"
 import { ParcoursOverview } from "@/components/marketing/sections/parcours/overview-section"
 import { ParcoursCurriculum } from "@/components/marketing/sections/parcours/curriculum-section"
@@ -13,12 +18,29 @@ import { LearningPathService } from "@/services/learning-path-service"
 import { CatalogService } from "@/services/catalog-service"
 import { PricingService } from "@/services/pricing-service"
 
+type Props = { params: Promise<{ locale: string; slug: string }> }
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+    if (!isQuebec) return {}
+    const { slug } = await params
+    const index = PATHS.findIndex((path) => path.slug === slug)
+    if (index < 0) return {}
+    return { title: quebecMessages.paths.items[index].title, description: PATHS[index].lead }
+}
+
 export default async function ParcoursPage({
     params,
 }: {
     params: Promise<{ locale: string; slug: string }>
 }) {
     const { locale, slug } = await params
+
+    if (isQuebec) {
+        const index = PATHS.findIndex((path) => path.slug === slug)
+        if (index < 0) notFound()
+        return <QuebecPathView index={index} />
+    }
+
     const learningPath = await LearningPathService.getLearningPathBySlug(slug)
 
     if (!learningPath) {

@@ -11,6 +11,8 @@
     "about": "À propos",
     "contact": "Contact",
     "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation",
     "demo": "Demander une démo",
     "format": "Format entreprise",
     "partners": "Institutions et partenaires",
@@ -55,7 +57,7 @@
   "paths": {
     "title": "Choisissez le parcours de votre équipe",
     "toolsLabel": "Outils",
-    "cta": "Demander une démo",
+    "cta": "Voir le parcours",
     "items": [
       { "tag": "COURS D’ENTRÉE · 3 SEMAINES", "title": "Comprendre l’IA sans jargon technique", "points": ["Ce que l’IA générative fait, et ne fait pas", "Cinq cas d’usage concrets", "Premiers pas avec les outils", "Un atelier en direct par semaine"], "boxLabel": "Pour qui", "box": "Tous les métiers, tous les niveaux" },
       { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour les Commerciaux & Vente", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Gemini, ChatGPT ou Claude, Perplexity, Apollo.io, Gamma" },
@@ -102,6 +104,41 @@
     "rights": "© {year} Edupro Diangal Inc. Tous droits réservés.",
     "location": "Québec, Canada",
     "recaptcha": "Ce site est protégé par reCAPTCHA. La <privacy>politique de confidentialité</privacy> et les <terms>conditions d’utilisation</terms> de Google s’appliquent."
+  },
+  "pathPage": {
+    "back": "Tous les parcours",
+    "seeProgram": "Voir le programme",
+    "facts": "En bref",
+    "course": "COURS {n} · 2 SEMAINES",
+    "audience": "À qui s’adresse ce parcours",
+    "toolsNote": "Outils gratuits ou offerts en version gratuite pour la plupart. La liste peut évoluer.",
+    "ctaTitle": "Former votre équipe",
+    "others": "Les autres parcours",
+    "path": {
+      "facts": [
+        { "title": "3 cours", "text": "Deux semaines chacun" },
+        { "title": "6 semaines", "text": "Aussi offert en format intensif" },
+        { "title": "70 % en ligne, 30 % en atelier", "text": "Ateliers en direct, en français" },
+        { "title": "Attestation à la réussite", "text": "Seuil de 70 % par cours" }
+      ],
+      "programTitle": "Le programme",
+      "programText": "Trois cours de deux semaines, puis un projet appliqué à votre travail.",
+      "project": "Projet final",
+      "ctaText": "Groupes de 8 à 15 personnes, en ligne ou dans vos locaux. Le prix dépend du format et du nombre de personnes."
+    },
+    "entry": {
+      "facts": [
+        { "title": "1 cours", "text": "À suivre avant les parcours par métier" },
+        { "title": "3 semaines", "text": "En groupe" },
+        { "title": "En ligne et en direct", "text": "Un atelier par semaine" },
+        { "title": "Aucun prérequis", "text": "Aucune connaissance technique demandée" }
+      ],
+      "programTitle": "Ce que vous apprendrez",
+      "programText": "Trois semaines pour partir du bon pied.",
+      "project": "À la fin du cours",
+      "tools": "ChatGPT ou Claude, Gemini, NotebookLM",
+      "ctaText": "Dites-nous combien de personnes veulent commencer. Nous vous proposerons des dates et une soumission."
+    }
   },
   "demoRequest": {
     "title": {
@@ -211,7 +248,7 @@
           "placeholder": "Nombre de personnes à former, format souhaité, échéancier, questions..."
         }
       },
-      "privacy": "En envoyant ce formulaire, vous acceptez qu’Edupro Diangal Inc. utilise ces renseignements pour répondre à votre demande et préparer votre démonstration.",
+      "privacy": "En envoyant ce formulaire, vous acceptez qu’Edupro Diangal Inc. utilise ces renseignements pour répondre à votre demande et préparer votre démonstration. <link>Politique de confidentialité</link>",
       "submit": {
         "sending": "Envoi en cours...",
         "send": "Envoyer la demande"

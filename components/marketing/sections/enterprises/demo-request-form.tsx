@@ -350,7 +350,11 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
             t("submit.send")
           )}
         </Button>
-        {isQuebec && <p className="text-xs text-muted-foreground">{t("privacy")}</p>}
+        {isQuebec && <p className="text-xs text-muted-foreground">
+          {t.rich("privacy", {
+            link: (chunks) => <Link href={`/${locale}/confidentialite`} className="underline hover:text-foreground">{chunks}</Link>,
+          })}
+        </p>}
       </form>
     </div>
   )
