@@ -50,7 +50,7 @@ export const notice: LegalDocument = {
     {
       title: "Marques et images",
       body: [
-        "ChatGPT, Claude, Gemini, Perplexity, Canva, HeyGen, Apollo.io, Notion, NotebookLM et Gamma sont des marques de leurs propriétaires. Elles sont citées pour décrire les outils utilisés en formation, sans lien d’affiliation.",
+        "Claude, ChatGPT, Gemini, Copilot, Gmail, Google Sheets, Canva, HeyGen, Apollo.io, Notion et Gamma sont des marques de leurs propriétaires. Elles sont citées pour décrire les outils utilisés en formation, sans lien d’affiliation.",
         "Certaines photos proviennent d’Unsplash et sont utilisées selon sa licence.",
       ],
     },

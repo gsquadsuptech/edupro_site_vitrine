@@ -20,7 +20,7 @@ export const PATHS: PathDetail[] = [
     courses: [
       { text: "Comprendre ce qu’est l’IA générative, où elle aide vraiment et où elle se trompe." },
       { text: "Repérer cinq situations de votre travail où l’IA peut servir." },
-      { text: "Essayer ChatGPT ou Claude, Gemini et NotebookLM, en retirant d’abord les renseignements à protéger." },
+      { text: "Essayer deux usages avec Claude, en retirant d’abord les renseignements à protéger, et voir la même tâche faite par d’autres modèles." },
       { text: "Pratiquer en groupe et poser ses questions en direct." },
     ],
     project: { text: "Chaque personne sait rédiger une requête claire, vérifier la réponse obtenue et choisir son parcours métier." },
@@ -76,7 +76,7 @@ export const PATHS: PathDetail[] = [
     courses: [
       { subtitle: "L’IA vous aide à y voir clair", hours: "10,5", text: "Piloter votre équipe avec des données fiables, préparer vos réunions et communiquer clairement." },
       { subtitle: "L’IA au service de votre stratégie et de votre équipe", hours: "10,5", text: "Affiner votre vision, développer votre équipe et construire des présentations qui mobilisent." },
-      { subtitle: "Construire son système de pilotage augmenté par l’IA", hours: "14", text: "Automatiser vos rapports stratégiques, organiser l’intelligence d’affaires et fixer les règles d’usage de l’IA." },
+      { subtitle: "Construire son système de pilotage augmenté par l’IA", hours: "14,5", text: "Automatiser vos rapports stratégiques, organiser l’intelligence d’affaires et fixer les règles d’usage de l’IA." },
     ],
     project: { title: "Mon système de pilotage augmenté par l’IA", items: ["Un tableau de bord de pilotage", "Un plan stratégique de 90 jours", "Un système d’intelligence d’affaires", "La feuille de route IA de l’organisation", "Une présentation au conseil d’administration", "Un plan d’action de 30 jours"] },
   },

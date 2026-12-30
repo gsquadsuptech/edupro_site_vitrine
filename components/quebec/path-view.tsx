@@ -102,7 +102,7 @@ export async function QuebecPathView({ index }: { index: number }) {
             <div className="rounded-xl border border-border bg-card p-8">
               <h2 className="mb-4 flex items-center gap-2 text-lg font-bold"><Wrench className="h-5 w-5 text-primary" />{t("paths.toolsLabel")}</h2>
               <p className="mb-3 text-sm font-semibold">{isEntry ? t("pathPage.entry.tools") : path.box}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{t("pathPage.toolsNote")}</p>
+              <p className="text-sm leading-relaxed text-muted-foreground">{t(isEntry ? "pathPage.entry.toolsNote" : "pathPage.toolsNote")}</p>
             </div>
           </div>
         </Container>

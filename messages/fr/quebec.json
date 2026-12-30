@@ -60,11 +60,11 @@
     "cta": "Voir le parcours",
     "items": [
       { "tag": "COURS D’ENTRÉE · 3 SEMAINES", "title": "Comprendre l’IA sans jargon technique", "points": ["Ce que l’IA générative fait, et ne fait pas", "Cinq cas d’usage concrets", "Premiers pas avec les outils", "Un atelier en direct par semaine"], "boxLabel": "Pour qui", "box": "Tous les métiers, tous les niveaux" },
-      { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour la vente et le développement des affaires", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Gemini, ChatGPT ou Claude, Perplexity, Apollo.io, Gamma, Notion" },
-      { "tag": "PARCOURS 2 · 6 SEMAINES", "title": "IA pour le marketing et les communications", "points": ["Fini de créer à la main", "De l’audience à la conversion", "La marque incontournable"], "box": "ChatGPT ou Claude, Gemini, Canva, HeyGen, Perplexity" },
-      { "tag": "PARCOURS 3 · 6 SEMAINES", "title": "IA pour les RH et le recrutement", "points": ["Fini de se noyer dans les CV", "Former, engager, fidéliser", "La direction RH augmentée"], "box": "ChatGPT ou Claude, Gemini, Perplexity, Gamma" },
-      { "tag": "PARCOURS 4 · 6 SEMAINES", "title": "IA pour la finance et la comptabilité", "points": ["Fini de passer des heures sur les chiffres", "Décider avec précision", "Le financier augmenté"], "box": "Gemini dans Google Sheets, ChatGPT ou Claude, Perplexity, NotebookLM, Gamma" },
-      { "tag": "PARCOURS 5 · 6 SEMAINES", "title": "IA pour les gestionnaires et les dirigeants", "points": ["Fini de décider dans le flou", "Leader augmenté", "Le dirigeant incontournable"], "box": "ChatGPT ou Claude, Gemini, Perplexity, NotebookLM, Gamma" }
+      { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour la vente et le développement des affaires", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Claude, Gmail, Google Sheets, Notion, Gamma ; Apollo.io en démonstration" },
+      { "tag": "PARCOURS 2 · 6 SEMAINES", "title": "IA pour le marketing et les communications", "points": ["Fini de créer à la main", "De l’audience à la conversion", "La marque incontournable"], "box": "Claude, Google Sheets, Canva, HeyGen ; ChatGPT pour les images" },
+      { "tag": "PARCOURS 3 · 6 SEMAINES", "title": "IA pour les RH et le recrutement", "points": ["Fini de se noyer dans les CV", "Former, engager, fidéliser", "La direction RH augmentée"], "box": "Claude, Google Sheets" },
+      { "tag": "PARCOURS 4 · 6 SEMAINES", "title": "IA pour la finance et la comptabilité", "points": ["Fini de passer des heures sur les chiffres", "Décider avec précision", "Le financier augmenté"], "box": "Claude, Google Sheets, Gamma" },
+      { "tag": "PARCOURS 5 · 6 SEMAINES", "title": "IA pour les gestionnaires et les dirigeants", "points": ["Fini de décider dans le flou", "Leader augmenté", "Le dirigeant incontournable"], "box": "Claude, Google Sheets, Gamma" }
     ]
   },
   "format": {
@@ -112,7 +112,7 @@
     "course": "COURS {n} · 2 SEMAINES",
     "hours": "Environ {hours} heures",
     "audience": "À qui s’adresse ce parcours",
-    "toolsNote": "Certains exercices demandent un forfait payant, à prévoir en plus. Nous le précisons avant l’inscription.",
+    "toolsNote": "Les parcours demandent un forfait Claude payant, Pro ou Team, à prévoir en plus. Nous précisons les autres comptes avant l’inscription.",
     "ctaTitle": "Former votre équipe",
     "others": "Les autres parcours",
     "path": {
@@ -137,7 +137,8 @@
       "programTitle": "Ce que vous apprendrez",
       "programText": "Trois semaines pour partir du bon pied.",
       "project": "À la fin du cours",
-      "tools": "ChatGPT ou Claude, Gemini, NotebookLM",
+      "tools": "Claude ; ChatGPT, Gemini et Copilot en démonstration",
+      "toolsNote": "Le forfait gratuit de Claude suffit pour ce cours.",
       "ctaText": "Dites-nous combien de personnes veulent commencer. Nous vous proposerons des dates et une soumission."
     }
   },
@@ -359,8 +360,8 @@
         { "q": "Combien coûte une formation ?", "a": "Le prix est établi sur soumission, selon le nombre de personnes, le lieu et le nombre de parcours choisis." },
         { "q": "La formation compte-t-elle pour la Loi du 1 % ?", "a": "La loi vise les employeurs dont la masse salariale dépasse 2 M$. Nous vous remettons les attestations et les rapports à joindre à votre dossier. L’admissibilité de vos dépenses dépend de votre situation : validez-la avec votre comptable ou auprès de la Commission des partenaires du marché du travail." },
         { "q": "Tout se passe-t-il en français ?", "a": "Oui : les cours, la plateforme, les ateliers et le soutien par courriel sont en français. Certains outils d’IA utilisés en exercice peuvent afficher des menus en anglais." },
-        { "q": "Quels outils faut-il prévoir ?", "a": "Un ordinateur et une connexion Internet. Les parcours utilisent surtout ChatGPT ou Claude, Gemini et Perplexity, puis des outils propres à chaque métier. Certains exercices demandent un forfait payant : nous le précisons avant l’inscription." },
-        { "q": "Pouvons-nous travailler sur nos propres dossiers ?", "a": "Oui, c’est le but des ateliers. Retirez d’abord les renseignements personnels et confidentiels des documents utilisés." }
+        { "q": "Quels outils faut-il prévoir ?", "a": "Un ordinateur, une connexion Internet et un compte Claude. Le forfait gratuit suffit pour le cours d’entrée ; les cinq parcours demandent un forfait payant, Pro ou Team. Certains exercices utilisent aussi un compte Google, Notion, Gamma, Canva, ChatGPT ou HeyGen. Nous précisons la liste avant l’inscription. Chaque cours comprend aussi une courte démonstration de la même tâche avec un autre modèle." },
+        { "q": "Pouvons-nous travailler sur nos propres dossiers ?", "a": "Oui, c’est le but des ateliers. Retirez d’abord les renseignements personnels et confidentiels des documents utilisés. Quand un exercice relie Claude à un autre outil, il se fait sur un compte d’entraînement, avec des données fictives." }
       ]
     },
     "cta": { "title": "Parlez-nous de votre équipe", "text": "Dites-nous combien de personnes vous voulez former et dans quels métiers. Nous préparons la démonstration à partir de votre situation." }
