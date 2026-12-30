@@ -111,7 +111,7 @@ function generateEmailTemplate(type: string, data: Record<string, any>, locale: 
         ${data.specialties ? `<div class="field"><span class="label">Spécialités:</span> <div class="value">${data.specialties}</div></div>` : ''}
         ${data.wants_certification ? `<div class="field"><span class="label">Certification souhaitée:</span> <div class="value">Oui (250K FCFA)</div></div>` : ''}
         ${data.bootcamp ? `<div class="field"><span class="label">Bootcamp:</span> <div class="value">Oui</div></div>` : ''}
-        ${data.cv_url ? `<div class="field"><span class="label">CV:</span> <div class="value"><a href="${data.cv_url}">Télécharger le CV</a></div></div>` : ''}
+        ${data.cv_url ? `<div class="field"><span class="label">CV:</span> <div class="value"><a href="${data.cv_url}">Télécharger le CV</a></div></div>` : ''}${data.cv_note ? `<div class="field"><div class="value">${data.cv_note}</div></div>` : ''}
         ${data.cover_letter ? `<div class="field"><span class="label">Lettre de motivation:</span> <div class="value">${data.cover_letter}</div></div>` : ''}
       `
             break
@@ -155,7 +155,7 @@ function generateEmailTemplate(type: string, data: Record<string, any>, locale: 
         <div class="field"><span class="label">Email:</span> <div class="value">${data.email || '-'}</div></div>
         ${data.phone ? `<div class="field"><span class="label">Téléphone:</span> <div class="value">${data.phone}</div></div>` : ''}
         ${data.position ? `<div class="field"><span class="label">Poste souhaité:</span> <div class="value">${data.position}</div></div>` : ''}
-        ${data.cv_url ? `<div class="field"><span class="label">CV:</span> <div class="value"><a href="${data.cv_url}">Télécharger le CV</a></div></div>` : ''}
+        ${data.cv_url ? `<div class="field"><span class="label">CV:</span> <div class="value"><a href="${data.cv_url}">Télécharger le CV</a></div></div>` : ''}${data.cv_note ? `<div class="field"><div class="value">${data.cv_note}</div></div>` : ''}
         ${data.cover_letter ? `<div class="field"><span class="label">Lettre de motivation:</span> <div class="value">${data.cover_letter}</div></div>` : ''}
       `
             break

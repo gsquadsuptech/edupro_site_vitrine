@@ -3,6 +3,8 @@ import { createClient } from '@supabase/supabase-js'
 import { randomUUID } from 'crypto'
 import { verifyRecaptchaToken } from "@/lib/recaptcha"
 import { sendFormNotificationEmail } from "@/lib/email-notifications"
+import { PRIVATE_CV_BUCKET, PRIVATE_CV_NOTE, assertPrivateCvBucket, signCvLink } from "@/lib/cv-storage"
+import { isQuebec } from "@/lib/market"
 
 export const dynamic = 'force-dynamic'
 
@@ -114,13 +116,15 @@ export async function POST(request: NextRequest) {
         // Upload du CV vers Supabase Storage
         const fileExtension = cvFile.name.split('.').pop() || 'pdf'
         const fileName = `${randomUUID()}.${fileExtension}`
-        const filePath = `trainer-applications-cvs/${fileName}`
+        const bucket = isQuebec ? PRIVATE_CV_BUCKET : 'trainer-applications-cvs'
+        const filePath = `${isQuebec ? 'formateurs' : 'trainer-applications-cvs'}/${fileName}`
+        if (isQuebec) await assertPrivateCvBucket(supabaseAdmin)
 
         const fileBuffer = await cvFile.arrayBuffer()
 
         const { data: uploadData, error: uploadError } = await supabaseAdmin
             .storage
-            .from('trainer-applications-cvs')
+            .from(bucket)
             .upload(filePath, fileBuffer, {
                 contentType: cvFile.type,
                 upsert: false
@@ -134,11 +138,11 @@ export async function POST(request: NextRequest) {
             )
         }
 
-        // Récupérer l'URL publique du CV
-        const { data: { publicUrl } } = supabaseAdmin
-            .storage
-            .from('trainer-applications-cvs')
-            .getPublicUrl(filePath)
+        // Afrique : adresse publique. Québec : chemin privé en base et lien
+        // temporaire dans le courriel.
+        const cvUrl = isQuebec
+            ? `${bucket}/${filePath}`
+            : supabaseAdmin.storage.from(bucket).getPublicUrl(filePath).data.publicUrl
 
         // Enregistrer la candidature en base de données
         const { data: applicationData, error: dbError } = await supabaseAdmin
@@ -150,7 +154,7 @@ export async function POST(request: NextRequest) {
                 phone: phone?.trim() || null,
                 experience_years,
                 specialties: specialties?.trim() || null,
-                cv_url: publicUrl,
+                cv_url: cvUrl,
                 cv_filename: cvFile.name,
                 cover_letter: cover_letter?.trim() || null,
                 wants_certification: wants_certification || false,
@@ -166,7 +170,7 @@ export async function POST(request: NextRequest) {
 
             // Supprimer le fichier uploadé en cas d'erreur
             await supabaseAdmin.storage
-                .from('trainer-applications-cvs')
+                .from(bucket)
                 .remove([filePath])
                 .catch(console.error)
 
@@ -189,7 +193,8 @@ export async function POST(request: NextRequest) {
                     specialties,
                     wants_certification,
                     bootcamp,
-                    cv_url: publicUrl,
+                    cv_url: isQuebec ? await signCvLink(supabaseAdmin, filePath) : cvUrl,
+                    ...(isQuebec && { cv_note: PRIVATE_CV_NOTE }),
                     cover_letter,
                 },
                 locale,
