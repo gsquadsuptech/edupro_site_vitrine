@@ -29,7 +29,7 @@ export const notice: LegalDocument = {
         "Le site est publié par Edupro Diangal Inc., société constituée au fédéral, qui offre ses services sous le nom EduPro Diangal.",
         [
           "Siège : [[adresse complète]]",
-          "Numéro de société fédérale : [[numéro]]",
+          "Numéro de société fédérale : 1820177-3",
           "Numéro d’entreprise du Québec (NEQ) : [[numéro]]",
           "Courriel : " + EMAIL,
         ],
