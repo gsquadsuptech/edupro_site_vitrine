@@ -10,8 +10,8 @@ import { useLanguage } from "@/hooks/useLanguage"
 import { toast } from "sonner"
 import { useRecaptcha } from "@/components/marketing/recaptcha-provider"
 
-export function Newsletter() {
-  const t = useTranslations("landing.newsletter")
+export function Newsletter({ namespace = "landing.newsletter" }: { namespace?: string }) {
+  const t = useTranslations(namespace)
   const { locale } = useLanguage()
   const { executeRecaptcha, isLoaded: recaptchaLoaded } = useRecaptcha()
   const [email, setEmail] = useState("")

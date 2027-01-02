@@ -1,6 +1,9 @@
 import { Container } from "@/components/marketing/layout/container"
 import { getTranslations } from "next-intl/server"
 import type { Metadata } from "next"
+import { QuebecLegalView, legalMetadata } from "@/components/quebec/legal-view"
+import { notice } from "@/content/quebec/legal"
+import { isQuebec } from "@/lib/market"
 import { LegalContentDisplay } from "@/components/sections/legal/legal-content-display"
 
 export const dynamic = 'force-dynamic'
@@ -10,6 +13,7 @@ type Props = {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
+    if (isQuebec) return legalMetadata(notice)
     const { locale } = await params
     return {
         title: locale === 'fr' ? "Mentions Légales | EduPro" : "Legal Notice | EduPro",
@@ -20,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function MentionsLegalesPage({ params }: Props) {
+    if (isQuebec) return <QuebecLegalView doc={notice} />
     const { locale } = await params
     return (
         <main className="flex-1">

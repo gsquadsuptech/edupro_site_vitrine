@@ -1,0 +1,502 @@
+{
+  "meta": { "title": "EduPro Diangal | La formation en IA pour les équipes d’ici", "description": "Cinq parcours pratiques, en français, pour former vos équipes à l’IA : ventes, marketing, ressources humaines, finance et gestion." },
+  "tagline": "La formation en IA pour les équipes d’ici",
+  "nav": {
+    "label": "Navigation principale",
+    "menu": "Menu",
+    "home": "Accueil",
+    "catalogue": "IA pour les Pros",
+    "enterprises": "Entreprises",
+    "law": "Loi du 1 %",
+    "about": "À propos",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation",
+    "demo": "Demander une démo",
+    "format": "Format entreprise",
+    "partners": "Institutions et partenaires",
+    "trainers": "Animer nos ateliers"
+  },
+  "hero": {
+    "title": "Formez vos équipes à l’IA,",
+    "highlight": "métier par métier",
+    "subtitle": "Cinq parcours pratiques, en français, pour les ventes, le marketing, les ressources humaines, la finance et la gestion.",
+    "secondary": "Voir les parcours",
+    "imageAlt": "Trois collègues travaillent côte à côte devant leurs ordinateurs",
+    "checks": ["Aucun prérequis technique", "Attestation à la réussite"],
+    "stats": [
+      { "value": "5", "label": "Parcours métiers" },
+      { "value": "15", "label": "Cours pratiques" },
+      { "value": "6 sem.", "label": "Par parcours" },
+      { "value": "8 à 15", "label": "Personnes par groupe" }
+    ]
+  },
+  "problem": {
+    "title": "L’IA est au bureau. La méthode, pas toujours.",
+    "subtitle": "Quatre situations que nos parcours aident à corriger.",
+    "imageAlt": "Une équipe en atelier autour d’une table, devant un mur de notes autocollantes",
+    "consequence": "Conséquence :",
+    "closing": "Et si la formation partait de votre métier plutôt que de l’outil ?",
+    "items": [
+      { "title": "Usages dispersés", "lead": "Chacun sa méthode", "text": "Les outils d’IA sont adoptés au cas par cas, sans pratique commune d’un poste à l’autre.", "consequence": "des résultats inégaux et difficiles à reproduire." },
+      { "title": "Formations génériques", "lead": "Trop loin du poste", "text": "Une introduction à l’IA ne montre pas comment préparer une relance, une offre d’emploi ou un budget.", "consequence": "peu de changement dans le travail quotidien." },
+      { "title": "Données exposées", "lead": "Un réflexe à acquérir", "text": "Coller un document client dans un outil public peut exposer des renseignements personnels.", "consequence": "un risque pour l’entreprise et pour ses clients." },
+      { "title": "Preuves manquantes", "lead": "Des heures oubliées", "text": "Sans registre ni attestation, la formation suivie est difficile à documenter.", "consequence": "des dépenses difficiles à justifier." }
+    ]
+  },
+  "solution": {
+    "title": "Un catalogue, trois engagements",
+    "subtitle": "« IA pour les Pros » est conçu avec Algorix Solutions pour des équipes sans profil technique, qui veulent des résultats dans leur travail courant.",
+    "items": [
+      { "title": "Par métier", "lead": "Vos dossiers, vos tâches", "text": "Chaque parcours part du travail réel d’une fonction et se termine par un projet appliqué.", "note": "Exemple : une séquence de prospection prête à envoyer" },
+      { "title": "En direct et en ligne", "lead": "Environ 75 % en ligne, 25 % en atelier", "text": "Vos équipes avancent à leur rythme, puis pratiquent en atelier avec une formatrice ou un formateur.", "note": "Aussi offert en format intensif, dans vos locaux" },
+      { "title": "Preuves à l’appui", "lead": "Progression, résultats, attestations", "text": "La plateforme conserve la progression et les résultats de chaque personne. Vos rapports sont prêts à exporter.", "note": "Attestation EduPro Diangal × Algorix à la réussite" }
+    ]
+  },
+  "paths": {
+    "title": "Choisissez le parcours de votre équipe",
+    "toolsLabel": "Outils",
+    "cta": "Voir le parcours",
+    "items": [
+      { "tag": "COURS D’ENTRÉE · 3 SEMAINES", "title": "Comprendre l’IA sans jargon technique", "points": ["Ce que l’IA générative fait, et ne fait pas", "Cinq cas d’usage concrets", "Premiers pas avec les outils", "Un atelier en direct par semaine"], "boxLabel": "Pour qui", "box": "Tous les métiers, tous les niveaux" },
+      { "tag": "PARCOURS 1 · 6 SEMAINES", "title": "IA pour la vente et le développement des affaires", "points": ["Fini de perdre du temps", "De la prospection à la signature", "Incontournable"], "box": "Claude, Gmail, Google Sheets, Notion, Gamma ; Apollo.io en démonstration" },
+      { "tag": "PARCOURS 2 · 6 SEMAINES", "title": "IA pour le marketing et les communications", "points": ["Fini de créer à la main", "De l’audience à la conversion", "La marque incontournable"], "box": "Claude, Google Sheets, Canva, HeyGen ; ChatGPT pour les images" },
+      { "tag": "PARCOURS 3 · 6 SEMAINES", "title": "IA pour les RH et le recrutement", "points": ["Fini de se noyer dans les CV", "Former, engager, fidéliser", "La direction RH augmentée"], "box": "Claude, Google Sheets" },
+      { "tag": "PARCOURS 4 · 6 SEMAINES", "title": "IA pour la finance et la comptabilité", "points": ["Fini de passer des heures sur les chiffres", "Décider avec précision", "Le financier augmenté"], "box": "Claude, Google Sheets, Gamma" },
+      { "tag": "PARCOURS 5 · 6 SEMAINES", "title": "IA pour les gestionnaires et les dirigeants", "points": ["Fini de décider dans le flou", "Leader augmenté", "Le dirigeant incontournable"], "box": "Claude, Google Sheets, Gamma" }
+    ]
+  },
+  "format": {
+    "title": "Le format en chiffres",
+    "items": [
+      { "value": "75 %", "label": "EN LIGNE", "text": "À faire au moment qui convient" },
+      { "value": "25 %", "label": "EN ATELIER", "text": "En direct, avec une personne formatrice" },
+      { "value": "3", "label": "COURS PAR PARCOURS", "text": "Deux semaines chacun, environ 35 heures en tout" },
+      { "value": "3 jours", "label": "PAR PARCOURS EN INTENSIF", "text": "Un jour par cours, environ 7 heures par jour" },
+      { "value": "70 %", "label": "SEUIL DE RÉUSSITE", "text": "Exigé pour chaque cours" },
+      { "value": "1", "label": "PROJET FINAL", "text": "Réalisé à partir de votre travail" }
+    ]
+  },
+  "employers": {
+    "title": "Pensé pour les employeurs du Québec",
+    "items": [
+      { "title": "LOI DU 1 %", "lead": "Formation de la main-d’œuvre", "points": ["Masse salariale de plus de 2 M$ : au moins 1 % à investir en formation", "Attestations et rapports de formation fournis pour votre dossier"] },
+      { "title": "EN FRANÇAIS", "lead": "Du premier écran au soutien", "points": ["Cours, plateforme et ateliers en français", "Soutien en français par courriel, aux heures du Québec"] },
+      { "title": "PARTOUT AU QUÉBEC", "lead": "En ligne ou sur place", "points": ["Ateliers à l’heure de l’Est", "Format intensif offert dans vos locaux, sur soumission"] }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à former vos équipes ?",
+    "items": [
+      { "title": "JE REPRÉSENTE UNE ENTREPRISE", "text": "Démonstration en ligne · Soumission selon la taille du groupe", "cta": "Demander une démo" },
+      { "title": "JE REPRÉSENTE UNE INSTITUTION", "text": "Cégeps, organismes et cabinets · Offre en marque blanche", "cta": "Parler partenariat" },
+      { "title": "JE SUIS FORMATRICE OU FORMATEUR", "text": "Animation d’ateliers en français au Québec", "cta": "Proposer ma candidature" }
+    ],
+    "reassurances": ["Aucun prérequis technique", "Plateforme et soutien en français", "Attestation pour chaque cours réussi", "Rapports de formation exportables"]
+  },
+  "newsletter": { "title": "Recevez notre infolettre", "subtitle": "Nouveaux parcours, dates d’ateliers et conseils pratiques sur l’IA au travail.", "placeholder": "Votre courriel", "cta": "M’abonner", "submitting": "Inscription...", "success": "Merci, votre abonnement est enregistré.", "error": "L’abonnement n’a pas fonctionné. Réessayez dans quelques instants.", "unsubscribe": "En vous abonnant, vous acceptez de recevoir les courriels d’EduPro Diangal. Désabonnement possible en tout temps." },
+  "footer": {
+    "meaning": "« Diangal » veut dire « enseigner » en wolof.",
+    "catalogue": "Catalogue",
+    "resources": "Ressources",
+    "company": "EduPro Diangal",
+    "rights": "© {year} Edupro Diangal Inc. Tous droits réservés.",
+    "location": "Québec, Canada",
+    "recaptcha": "Ce site est protégé par reCAPTCHA. La <privacy>politique de confidentialité</privacy> et les <terms>conditions d’utilisation</terms> de Google s’appliquent."
+  },
+  "pathPage": {
+    "back": "Tous les parcours",
+    "seeProgram": "Voir le programme",
+    "facts": "En bref",
+    "course": "COURS {n} · 2 SEMAINES",
+    "hours": "Environ {hours} heures",
+    "audience": "À qui s’adresse ce parcours",
+    "toolsNote": "Les parcours demandent un forfait Claude payant, Pro ou Team, à prévoir en plus. Nous précisons les autres comptes avant l’inscription.",
+    "ctaTitle": "Former votre équipe",
+    "others": "Les autres parcours",
+    "path": {
+      "facts": [
+        { "title": "3 cours", "text": "Deux semaines chacun" },
+        { "title": "6 semaines, environ 35 heures", "text": "Aussi offert en format intensif" },
+        { "title": "Environ 75 % en ligne, 25 % en atelier", "text": "Ateliers en direct, en français" },
+        { "title": "Attestation EduPro Diangal × Algorix", "text": "Pour chaque cours réussi à 70 %, et pour le parcours" }
+      ],
+      "programTitle": "Le programme",
+      "programText": "Trois cours de deux semaines, puis un projet appliqué à votre travail.",
+      "project": "Projet final",
+      "ctaText": "Groupes de 8 à 15 personnes, en ligne ou dans vos locaux. Le prix dépend du format et du nombre de personnes."
+    },
+    "entry": {
+      "facts": [
+        { "title": "1 cours", "text": "À suivre avant les parcours par métier" },
+        { "title": "3 semaines, environ 9 heures", "text": "En groupe" },
+        { "title": "En ligne et en direct", "text": "Un atelier par semaine" },
+        { "title": "Aucun prérequis", "text": "Aucune connaissance technique demandée" }
+      ],
+      "programTitle": "Ce que vous apprendrez",
+      "programText": "Trois semaines pour partir du bon pied.",
+      "project": "À la fin du cours",
+      "tools": "Claude ; ChatGPT, Gemini et Copilot en démonstration",
+      "toolsNote": "Le forfait gratuit de Claude suffit pour ce cours.",
+      "ctaText": "Dites-nous combien de personnes veulent commencer. Nous vous proposerons des dates et une soumission."
+    }
+  },
+  "demoRequest": {
+    "title": {
+      "enterprise": "Demandez une démonstration",
+      "institute": "Parlons partenariat"
+    },
+    "subtitle": {
+      "enterprise": "Dites-nous qui vous voulez former. Nous préparons une démonstration à partir du parcours qui vous intéresse.",
+      "institute": "Cégeps, organismes et cabinets : dites-nous à qui vous voulez offrir « IA pour les Pros »."
+    },
+    "form": {
+      "title": {
+        "enterprise": "Votre entreprise",
+        "institute": "Votre organisation"
+      },
+      "subtitle": "Les champs marqués d’un astérisque sont obligatoires",
+      "fields": {
+        "companyName": {
+          "label": {
+            "enterprise": "Nom de l’entreprise *",
+            "institute": "Nom de l’organisation *"
+          },
+          "placeholder": {
+            "enterprise": "Ex. : Distribution Laurier inc.",
+            "institute": "Ex. : Centre de formation Laurier"
+          }
+        },
+        "contactName": {
+          "label": "Votre nom *",
+          "placeholder": "Ex. : Camille Tremblay"
+        },
+        "email": {
+          "label": "Courriel professionnel *",
+          "placeholder": "nom@entreprise.ca"
+        },
+        "phone": {
+          "label": "Téléphone",
+          "placeholder": "514 555-0123"
+        },
+        "companySize": {
+          "label": {
+            "enterprise": "Taille de l’entreprise",
+            "institute": "Nombre de personnes à former"
+          },
+          "placeholder": "Sélectionnez",
+          "options": {
+            "enterprise": {
+              "1-10": "1 à 10 employés",
+              "11-50": "11 à 50 employés",
+              "51-200": "51 à 200 employés",
+              "201-500": "201 à 500 employés",
+              "500+": "Plus de 500 employés"
+            },
+            "institute": {
+              "1-50": "1 à 50 personnes",
+              "51-200": "51 à 200 personnes",
+              "201-500": "201 à 500 personnes",
+              "501-1000": "501 à 1000 personnes",
+              "1000+": "Plus de 1000 personnes"
+            }
+          }
+        },
+        "industry": {
+          "label": "Secteur d’activité",
+          "placeholder": "Sélectionnez",
+          "options": {
+            "Services professionnels": "Services professionnels",
+            "Finance et assurances": "Finance et assurances",
+            "Commerce et distribution": "Commerce et distribution",
+            "Fabrication": "Fabrication",
+            "Construction": "Construction",
+            "Technologies et télécommunications": "Technologies et télécommunications",
+            "Santé et services sociaux": "Santé et services sociaux",
+            "Éducation": "Éducation",
+            "Secteur public et organismes": "Secteur public et organismes",
+            "Autre": "Autre"
+          }
+        },
+        "path": {
+          "label": "Parcours qui vous intéresse",
+          "placeholder": "Sélectionnez",
+          "options": [
+            "Cours d’entrée : comprendre l’IA",
+            "Vente et développement des affaires",
+            "Marketing et communications",
+            "RH et recrutement",
+            "Finance et comptabilité",
+            "Gestionnaires et dirigeants",
+            "Plusieurs parcours, ou à déterminer"
+          ]
+        },
+        "country": {
+          "label": "Province",
+          "options": [
+            "Québec",
+            "Ontario",
+            "Nouveau-Brunswick",
+            "Autre province ou territoire"
+          ]
+        },
+        "city": {
+          "label": "Ville",
+          "placeholder": "Ex. : Montréal"
+        },
+        "message": {
+          "label": "Message (facultatif)",
+          "placeholder": "Nombre de personnes à former, format souhaité, échéancier, questions..."
+        }
+      },
+      "privacy": "En envoyant ce formulaire, vous acceptez qu’Edupro Diangal Inc. utilise ces renseignements pour répondre à votre demande et préparer votre démonstration. <link>Politique de confidentialité</link>",
+      "submit": {
+        "sending": "Envoi en cours...",
+        "send": "Envoyer la demande"
+      },
+      "success": { "title": "Demande envoyée", "message": "Merci. Notre équipe vous écrira pour convenir du moment de la démonstration.", "backHome": "Retour à l’accueil" },
+      "errors": {
+        "recaptchaNotLoaded": "La vérification de sécurité n’est pas encore prête. Patientez quelques instants.",
+        "recaptchaError": "La vérification de sécurité n’a pas fonctionné. Réessayez.",
+        "submitError": "La demande n’a pas pu être envoyée. Réessayez dans quelques instants.",
+        "genericError": "Une erreur est survenue. Réessayez dans quelques instants."
+      }
+    }
+  },
+  "enterprises": {
+    "meta": { "title": "Formation en IA pour les entreprises", "description": "Formez vos équipes à l’IA en ligne ou dans vos locaux, en groupes de 8 à 15 personnes, avec suivi, rapports et attestations." },
+    "hero": {
+      "title": "Formez vos équipes à l’IA,",
+      "highlight": "en ligne ou dans vos locaux",
+      "subtitle": "Vos équipes voient la théorie en ligne, puis pratiquent en atelier sur des cas tirés de votre entreprise. Vous suivez leur progression et recevez les attestations.",
+      "secondary": "Comparer les formats",
+      "imageAlt": "Une équipe en atelier autour d’une table, devant un mur de notes autocollantes",
+      "checks": [
+        "Démonstration en ligne",
+        "Soumission selon la taille du groupe",
+        "Aucun prérequis technique"
+      ],
+      "stats": [
+        { "value": "8 à 15", "label": "Personnes par groupe" },
+        { "value": "3 jours", "label": "Par parcours en intensif" },
+        { "value": "Environ 7 h", "label": "De pratique par jour en intensif" },
+        { "value": "70 %", "label": "Seuil de réussite par cours" }
+      ]
+    },
+    "challenges": {
+      "title": "Ce qui bloque souvent la formation en entreprise",
+      "subtitle": "Six situations courantes, et ce que nous prévoyons pour chacune.",
+      "answer": "Notre réponse",
+      "items": [
+        { "title": "Des horaires chargés", "text": "Libérer toute une équipe pendant plusieurs jours est rarement possible.", "answer": "Environ 75 % du parcours se fait en ligne, au moment qui convient à chaque personne." },
+        { "title": "Des niveaux différents", "text": "Certaines personnes utilisent déjà l’IA, d’autres n’ont jamais ouvert un de ces outils.", "answer": "Un cours d’entrée de trois semaines donne la même base à tout le monde." },
+        { "title": "Des besoins par service", "text": "Les ventes, les ressources humaines et la finance n’ont pas les mêmes tâches.", "answer": "Cinq parcours distincts, un par métier, à combiner selon vos services." },
+        { "title": "Des équipes réparties", "text": "Vos succursales et vos équipes en télétravail doivent suivre la même formation.", "answer": "Le même contenu et la même attestation, en ligne comme sur place." },
+        { "title": "Une formation vite oubliée", "text": "Sans suite concrète, les réflexes acquis en salle se perdent.", "answer": "Un accompagnement à distance jusqu’au projet final, réalisé à partir du travail de chaque personne." },
+        { "title": "Un budget à justifier", "text": "La direction veut savoir qui a suivi quoi, et avec quel résultat.", "answer": "Des rapports de progression et des attestations, prêts à exporter." }
+      ]
+    },
+    "formats": {
+      "title": "Trois façons de former vos équipes",
+      "subtitle": "Le contenu et l’attestation sont les mêmes d’un format à l’autre.",
+      "price": "Prix sur soumission",
+      "cta": "Demander une démo",
+      "items": [
+        {
+          "title": "En ligne avec ateliers",
+          "lead": "6 semaines par parcours",
+          "for": "Pour les équipes réparties ou difficiles à libérer",
+          "points": [
+            "Environ 75 % en ligne, à son rythme",
+            "Environ 25 % en ateliers en direct",
+            "Trois cours de deux semaines, environ 35 heures",
+            "Un projet final par personne"
+          ]
+        },
+        {
+          "title": "Intensif dans vos locaux",
+          "lead": "3 jours par parcours",
+          "for": "Pour former une équipe ensemble, sur vos cas réels",
+          "points": [
+            "Théorie en ligne avant les ateliers",
+            "Un jour par cours, environ 7 heures par jour",
+            "Dates choisies avec vous",
+            "Groupes de 8 à 15 personnes"
+          ]
+        },
+        {
+          "title": "Formule condensée",
+          "lead": "5 jours par parcours",
+          "for": "Pour un besoin pressant ou un seul cours",
+          "points": [
+            "Un parcours complet en 5 jours consécutifs",
+            "Ou un seul cours, selon votre besoin",
+            "Offerte sur demande"
+          ]
+        }
+      ]
+    },
+    "steps": {
+      "title": "Comment se déroule un intensif",
+      "items": [
+        { "title": "Avant, en ligne", "text": "Vidéos, questionnaires et exercices pour acquérir la base, chaque personne à son rythme." },
+        { "title": "Pendant, dans vos locaux", "text": "Un jour par cours consacré à la pratique : ateliers, cas de votre entreprise et mises en situation." },
+        { "title": "Après, à distance", "text": "Un accompagnement pour ancrer les acquis, jusqu’à la remise du projet final." }
+      ]
+    },
+    "follow": {
+      "title": "Ce que vous recevez comme employeur",
+      "items": [
+        { "title": "Le suivi de vos équipes", "text": "La progression et les résultats de chaque personne, conservés sur la plateforme." },
+        { "title": "Des rapports à exporter", "text": "De quoi rendre compte à votre direction et garder une trace des formations suivies." },
+        { "title": "Une attestation par personne", "text": "Remise pour chaque cours réussi à 70 %, au nom d’EduPro Diangal et d’Algorix, avec le nombre d’heures." }
+      ]
+    },
+    "faq": {
+      "title": "Vos questions",
+      "items": [
+        { "q": "Faut-il des connaissances techniques ?", "a": "Non. Les parcours s’adressent à des équipes sans profil technique. Le cours d’entrée explique l’IA sans jargon avant de passer aux parcours par métier." },
+        { "q": "Combien coûte une formation ?", "a": "Le prix est établi sur soumission, selon le nombre de personnes, le lieu et le nombre de parcours choisis." },
+        { "q": "La formation compte-t-elle pour la Loi du 1 % ?", "a": "La loi vise les employeurs dont la masse salariale dépasse 2 M$. Nous vous remettons les attestations et les rapports à joindre à votre dossier. L’admissibilité de vos dépenses dépend de votre situation : validez-la avec votre comptable ou auprès de la Commission des partenaires du marché du travail." },
+        { "q": "Tout se passe-t-il en français ?", "a": "Oui : les cours, la plateforme, les ateliers et le soutien par courriel sont en français. Certains outils d’IA utilisés en exercice peuvent afficher des menus en anglais." },
+        { "q": "Quels outils faut-il prévoir ?", "a": "Un ordinateur, une connexion Internet et un compte Claude. Le forfait gratuit suffit pour le cours d’entrée ; les cinq parcours demandent un forfait payant, Pro ou Team. Certains exercices utilisent aussi un compte Google, Notion, Gamma, Canva, ChatGPT ou HeyGen. Nous précisons la liste avant l’inscription. Chaque cours comprend aussi une courte démonstration de la même tâche avec un autre modèle." },
+        { "q": "Pouvons-nous travailler sur nos propres dossiers ?", "a": "Oui, c’est le but des ateliers. Retirez d’abord les renseignements personnels et confidentiels des documents utilisés. Quand un exercice relie Claude à un autre outil, il se fait sur un compte d’entraînement, avec des données fictives." }
+      ]
+    },
+    "cta": { "title": "Parlez-nous de votre équipe", "text": "Dites-nous combien de personnes vous voulez former et dans quels métiers. Nous préparons la démonstration à partir de votre situation." }
+  },
+  "privacyNote": "Vos renseignements servent seulement à traiter votre demande. <link>Politique de confidentialité</link>",
+  "aboutPage": {
+    "meta": { "title": "À propos", "description": "EduPro Diangal forme les équipes du Québec à l’IA, métier par métier et en français." },
+    "title": "Enseigner l’IA à partir du travail réel",
+    "subtitle": "EduPro Diangal forme les équipes du Québec à l’IA, métier par métier et en français.",
+    "imageAlt": "Trois collègues travaillent côte à côte devant leurs ordinateurs",
+    "story": [
+      { "title": "Un nom qui dit notre métier", "text": "« Diangal » veut dire « enseigner » en wolof, une langue parlée surtout en Afrique de l’Ouest. EduPro est une plateforme de formation professionnelle née en Afrique ; Edupro Diangal Inc. l’adapte aux entreprises d’ici. [[lien exact entre EduPro et Edupro Diangal Inc., et date de création]]" },
+      { "title": "Un catalogue conçu avec des spécialistes de l’IA", "text": "« IA pour les Pros » est conçu avec Algorix Solutions, une entreprise spécialisée en intelligence artificielle. EduPro Diangal apporte la plateforme et le suivi pédagogique, Algorix son expérience des outils." },
+      { "title": "L’équipe", "text": "[[nom, rôle, photo et courte présentation des personnes à afficher]]" }
+    ],
+    "principlesTitle": "Ce qui guide nos formations",
+    "principles": [
+      { "title": "Partir du métier", "text": "Un exemple tiré de votre travail vaut mieux qu’une démonstration générale. Chaque parcours suit les tâches d’une fonction." },
+      { "title": "Pratiquer avec quelqu’un", "text": "La théorie se voit en ligne. Les ateliers servent à essayer, à poser des questions et à corriger." },
+      { "title": "Garder une preuve", "text": "Progression, résultats et attestations sont conservés pour chaque personne formée." }
+    ],
+    "ctaTitle": "Parlons de votre équipe",
+    "ctaText": "Dites-nous ce que font vos équipes. Nous vous montrerons le parcours qui s’en approche le plus.",
+    "contact": "Nous écrire"
+  },
+  "contactPage": {
+    "meta": { "title": "Contact", "description": "Écrivez à l’équipe d’EduPro Diangal, en français, par courriel ou par formulaire." },
+    "title": "Nous écrire",
+    "subtitle": "Une question sur un parcours, un partenariat ou votre formation en cours ? Écrivez-nous.",
+    "email": { "title": "Par courriel", "text": "Nous répondons en français, aux heures du Québec." },
+    "demo": { "title": "Vous voulez voir la formation ?", "text": "Le formulaire de démonstration nous donne tout de suite les bons renseignements.", "link": "Demander une démo" },
+    "trainers": { "title": "Vous voulez animer des ateliers ?", "text": "Envoyez-nous votre candidature et votre CV.", "link": "Proposer ma candidature" },
+    "form": {
+      "title": "Envoyez-nous un message",
+      "fields": {
+        "firstname": {
+          "label": "Prénom",
+          "placeholder": "Camille"
+        },
+        "lastname": {
+          "label": "Nom",
+          "placeholder": "Tremblay"
+        },
+        "email": {
+          "label": "Courriel",
+          "placeholder": "nom@entreprise.ca"
+        },
+        "subject": {
+          "label": "Sujet",
+          "placeholder": "Sélectionnez un sujet",
+          "options": {
+            "Question sur une formation": "Question sur une formation",
+            "Partenariat": "Partenariat",
+            "Soutien technique": "Soutien technique",
+            "Renseignements personnels": "Renseignements personnels",
+            "Autre": "Autre"
+          }
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Comment pouvons-nous vous aider ?"
+        }
+      },
+      "submit": {
+        "sending": "Envoi en cours...",
+        "send": "Envoyer le message"
+      },
+      "success": { "title": "Message envoyé", "message": "Merci. Notre équipe vous répondra par courriel.", "sendAnother": "Envoyer un autre message" },
+      "errors": {
+        "subjectRequired": "Choisissez un sujet.",
+        "recaptchaNotLoaded": "La vérification de sécurité n’est pas encore prête. Patientez quelques instants.",
+        "recaptchaError": "La vérification de sécurité n’a pas fonctionné. Réessayez.",
+        "submitError": "Le message n’a pas pu être envoyé. Réessayez dans quelques instants.",
+        "genericError": "Une erreur est survenue. Réessayez dans quelques instants."
+      }
+    }
+  },
+  "trainerApplication": {
+    "meta": { "title": "Animer nos ateliers", "description": "Proposez votre candidature pour animer des ateliers sur l’IA, en français, au Québec." },
+    "title": "Votre candidature",
+    "subtitle": "Les champs marqués d’un astérisque sont obligatoires",
+    "page": { "title": "Animer nos ateliers", "subtitle": "Vous connaissez un métier et vous y utilisez l’IA ? Proposez-nous d’animer des ateliers en français, en ligne ou sur place." },
+    "form": {
+      "fields": {
+        "firstName": {
+          "label": "Prénom *",
+          "placeholder": "Ex. : Camille"
+        },
+        "lastName": {
+          "label": "Nom *",
+          "placeholder": "Ex. : Tremblay"
+        },
+        "email": {
+          "label": "Courriel *",
+          "placeholder": "nom@exemple.ca"
+        },
+        "phone": {
+          "label": "Téléphone",
+          "placeholder": "514 555-0123"
+        },
+        "experienceYears": {
+          "label": "Années d’expérience",
+          "placeholder": "Sélectionnez",
+          "options": {
+            "0": "Moins de 1 an",
+            "1": "1 à 2 ans",
+            "3": "3 à 5 ans",
+            "6": "6 à 10 ans",
+            "11": "Plus de 10 ans"
+          }
+        },
+        "specialties": {
+          "label": "Métiers et domaines d’expertise *",
+          "placeholder": "Ex. : ventes, marketing, ressources humaines, finance, gestion",
+          "hint": "Séparez vos domaines par des virgules. Indiquez aussi votre région."
+        },
+        "cv": {
+          "label": "CV * (PDF, DOC ou DOCX, 5 Mo au maximum)"
+        },
+        "coverLetter": {
+          "label": "Présentation *",
+          "placeholder": "Votre expérience en animation, votre usage de l’IA et vos disponibilités"
+        }
+      },
+      "submit": {
+        "sending": "Envoi en cours...",
+        "send": "Envoyer ma candidature"
+      },
+      "success": { "title": "Candidature envoyée", "message": "Merci. Notre équipe étudiera votre candidature et vous écrira par courriel.", "backHome": "Retour à l’accueil" },
+      "errors": {
+        "recaptchaNotLoaded": "La vérification de sécurité n’est pas encore prête. Patientez quelques instants.",
+        "recaptchaError": "La vérification de sécurité n’a pas fonctionné. Réessayez.",
+        "submitError": "La candidature n’a pas pu être envoyée. Réessayez dans quelques instants.",
+        "genericError": "Une erreur est survenue. Réessayez dans quelques instants."
+      }
+    }
+  }
+}

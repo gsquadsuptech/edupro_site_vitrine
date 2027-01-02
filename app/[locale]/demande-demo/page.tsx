@@ -5,6 +5,7 @@ import { Container } from "@/components/marketing/container"
 import Image from "next/image"
 import { useParams, useSearchParams } from "next/navigation"
 import { useTranslations } from "next-intl"
+import { isQuebec } from "@/lib/market"
 
 export const dynamic = 'force-dynamic'
 
@@ -14,12 +15,12 @@ export default function DemandeDemoPage() {
     const locale = (params?.locale as string) || 'fr'
     const type = searchParams?.get('type')
     const requestType = type === 'institute' ? 'institute' : 'enterprise'
-    const t = useTranslations("enterprises.demoRequest")
+    const t = useTranslations(isQuebec ? "quebec.demoRequest" : "enterprises.demoRequest")
 
     return (
         <main className="flex-1">
             {/* Hero Section */}
-            <section className="bg-gradient-to-br from-violet-50 via-white to-fuchsia-50 py-12">
+            <section className={isQuebec ? "bg-gradient-to-br from-primary/5 to-chart-2/5 py-12" : "bg-gradient-to-br from-violet-50 via-white to-fuchsia-50 py-12"}>
                 <div className="container mx-auto px-4 text-center">
                     {/* Logo is typically in header, but keeping it if design requires, 
               though simpler is usually better for form pages. 

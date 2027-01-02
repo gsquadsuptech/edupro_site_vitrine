@@ -12,6 +12,7 @@ import { toast } from "sonner"
 import Link from "next/link"
 import { useRecaptcha } from "@/components/marketing/recaptcha-provider"
 import { useTranslations } from "next-intl"
+import { isQuebec } from "@/lib/market"
 
 interface DemoRequestFormProps {
   requestType?: 'enterprise' | 'institute'
@@ -22,7 +23,7 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
   const searchParams = useSearchParams()
   const locale = (params?.locale as string) || 'fr'
   const { executeRecaptcha, isLoaded: recaptchaLoaded } = useRecaptcha()
-  const t = useTranslations("enterprises.demoRequest.form")
+  const t = useTranslations(isQuebec ? "quebec.demoRequest.form" : "enterprises.demoRequest.form")
 
   // Détecter le type depuis l'URL ou la prop
   const urlType = searchParams?.get('type')
@@ -31,6 +32,13 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
   const [error, setError] = useState<string | null>(null)
+
+  // Vitrine Quebec : province et parcours vise. Rien ne change en base, la
+  // province accompagne la ville et le parcours ouvre le message.
+  const provinces = isQuebec ? (t.raw("fields.country.options") as string[]) : []
+  const paths = isQuebec ? (t.raw("fields.path.options") as string[]) : []
+  const [province, setProvince] = useState(provinces[0] ?? "")
+  const [path, setPath] = useState(paths[Number(searchParams?.get('parcours') ?? NaN)] ?? "")
 
   const [formData, setFormData] = useState({
     company_name: "",
@@ -81,6 +89,11 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
         body: JSON.stringify({
           recaptcha_token: recaptchaToken,
           ...formData,
+          ...(isQuebec && {
+            country: "Canada",
+            city: [formData.city.trim(), province].filter(Boolean).join(", "),
+            message: [path && `Parcours visé : ${path}`, formData.message.trim()].filter(Boolean).join("\n\n"),
+          }),
           request_type: requestType,
           locale,
         }),
@@ -255,17 +268,33 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
         </div>
 
         <div className="grid gap-4 md:grid-cols-2">
-          <div className="space-y-2">
-            <Label htmlFor="country">{t("fields.country.label")}</Label>
-            <Input
-              id="country"
-              name="country"
-              placeholder={t("fields.country.placeholder")}
-              className="bg-muted"
-              value={formData.country}
-              onChange={handleChange}
-            />
-          </div>
+          {isQuebec ? (
+            <div className="space-y-2">
+              <Label htmlFor="province">{t("fields.country.label")}</Label>
+              <Select value={province} onValueChange={setProvince}>
+                <SelectTrigger id="province" className="bg-muted">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {provinces.map((name) => (
+                    <SelectItem key={name} value={name}>{name}</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+          ) : (
+            <div className="space-y-2">
+              <Label htmlFor="country">{t("fields.country.label")}</Label>
+              <Input
+                id="country"
+                name="country"
+                placeholder={t("fields.country.placeholder")}
+                className="bg-muted"
+                value={formData.country}
+                onChange={handleChange}
+              />
+            </div>
+          )}
           <div className="space-y-2">
             <Label htmlFor="city">{t("fields.city.label")}</Label>
             <Input
@@ -278,6 +307,22 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
             />
           </div>
         </div>
+
+        {isQuebec && (
+          <div className="space-y-2">
+            <Label htmlFor="path">{t("fields.path.label")}</Label>
+            <Select value={path} onValueChange={setPath}>
+              <SelectTrigger id="path" className="bg-muted">
+                <SelectValue placeholder={t("fields.path.placeholder")} />
+              </SelectTrigger>
+              <SelectContent>
+                {paths.map((name) => (
+                  <SelectItem key={name} value={name}>{name}</SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          </div>
+        )}
 
         <div className="space-y-2">
           <Label htmlFor="message">{t("fields.message.label")}</Label>
@@ -305,6 +350,11 @@ export function DemoRequestForm({ requestType: propRequestType }: DemoRequestFor
             t("submit.send")
           )}
         </Button>
+        {isQuebec && <p className="text-xs text-muted-foreground">
+          {t.rich("privacy", {
+            link: (chunks) => <Link href={`/${locale}/confidentialite`} className="underline hover:text-foreground">{chunks}</Link>,
+          })}
+        </p>}
       </form>
     </div>
   )

@@ -9,10 +9,12 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { CheckCircle2, Loader2, AlertCircle } from 'lucide-react'
 import { useRecaptcha } from "@/components/marketing/recaptcha-provider"
 import { useTranslations } from "next-intl"
+import { PrivacyNote } from "@/components/quebec/privacy-note"
+import { isQuebec } from "@/lib/market"
 
 export function ContactForm() {
     const { executeRecaptcha, isLoaded: recaptchaLoaded } = useRecaptcha()
-    const t = useTranslations("about.contact.form")
+    const t = useTranslations(isQuebec ? "quebec.contactPage.form" : "about.contact.form")
     const [isSubmitting, setIsSubmitting] = useState(false)
     const [isSuccess, setIsSuccess] = useState(false)
     const [error, setError] = useState<string | null>(null)
@@ -161,6 +163,7 @@ export function ContactForm() {
                         t("submit.send")
                     )}
                 </Button>
+                {isQuebec && <PrivacyNote />}
             </form>
         </div>
     )
